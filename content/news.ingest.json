@@ -1,5 +1,649 @@
 [
  {
+  "id": "ceed621722060fb96066cff5ca0361425b324ca7",
+  "title": "В GTA 6 игрокам советуют заглянуть в праздничный дом на Рождество",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcE1lWXdfWGMzTjdrTmRQQ1dpNjVsS2ZCNDBSREItVUNTQ1MxQ211Q1Z0dVNqamtvZTF4cWNNWFVfZ1IyOXB0eGRJRHV6ZUYxX0E5d2JjOGVQVTZNMm9mSG5CdUFfc2sycHh5d1Flb1lZc1NoVmxhSzh6NHpqTE1wSVJaWkk4WFdOandqVWdvMURMMUtpdE1maS1GbHR3RXVZcFBGNVZJbHVKUkVGcUc1TVZUVWZVaXl3Unc?oc=5",
+  "source": "Land of Games",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T11:04:21Z",
+  "image": "",
+  "tags": [],
+  "score": 78,
+  "verified": true
+ },
+ {
+  "id": "b2f82a8dc499127b2129f6602c0bec3b4977a945",
+  "title": "GTA VI Is Easily the Best Game I Played This Year. But These 9 Are Worth Your Time, Too.",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3NMb2JBQ2hNbk9EU2lxUGlUcktlUm5QN1pHcTkzWDdpRjhMWWFISHd6UzRkS1ZmTmtscTdGdTRXQ01Ydnl2WXlXZm1FRUhVanZNQk9VRFVZSHdhSnF1RVNESXVjV0lVNzVXa2d6eW9jWHNhTXE1MWtINU1rRUo2QTFzV1hRNEZh?oc=5",
+  "source": "Popular Mechanics",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T11:00:00Z",
+  "image": "",
+  "tags": [],
+  "score": 78,
+  "verified": true
+ },
+ {
+  "id": "1ac2861fcb7f2811d58d4a507462978f3b23525b",
+  "title": "GTA 6's Mandy Reacts to Mandy Memes",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxaC1PMEdPS3VFYUVYOUw3RWNleUpOejV0VGhEY2dac2tCMUFMVlVtODNMdExaR2VMY08zM3VDT3FBdDRIM3Zqb21IclY1aUJqUGJta1lRVXEwQTVzSl9mVFBheEFEcWRtMVNFNVZB?oc=5",
+  "source": "IGN",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T11:00:00Z",
+  "image": "",
+  "tags": [],
+  "score": 78,
+  "verified": true
+ },
+ {
+  "id": "e130bdb7076d5827b9439ba07666a06a4bbd5181",
+  "title": "GTA VI Sales and Distribution Banned in Iran",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94SXdEMXVpY25wYVN2Y3h3ekMwei1fVExwS1JfN0lqT1lPT1FDcmM0VzhGZVR0bzIxNEJMSkhqQmdSNkRXUmF4VXR3bVQ4NE9fRnFpNzhnaEd3UkZ3VjhRd054VllCYTdrVF9SQ1lLQlhUdw?oc=5",
+  "source": "WANA News Agency",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T10:59:28Z",
+  "image": "",
+  "tags": [],
+  "score": 78,
+  "verified": true
+ },
+ {
+  "id": "ac2ba93764cf2c2750e7b5ae0b6fb9641ef38581",
+  "title": "Ограбили полицию у неё под носом: в GTA 6 нашли способ незаметно обчистить участок",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYzhFcEZxTGMzWlZGVEcyZUR5NDBySFUxZWwwSzB1UU5HVjJHV1N4blpKclNvVWRrOXZBR0EtaDRaTkpDaTFfU1VQakxlNmtfVkFZTlBjX0t5M2pDaWM2YUh4RTQ1Sm9zNlBNdWxjbmhmdEF0MUxRMlBlbWhpWGptZUlBd2RfSTBBYWFnV0xmTmhGUmlaUTFGWkVBMjVTZ1ZRVS1SRkZxamNLYkRXZ0N4YVFhM2R1YWU0U29XY0FycEhpTXVjYmRfQ0o5Xzd3UQ?oc=5",
+  "source": "VGTimes",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T10:56:45Z",
+  "image": "",
+  "tags": [],
+  "score": 78,
+  "verified": true
+ },
+ {
+  "id": "db5e84572c9290b6c543f59bd3a39f961ec0e5bf",
+  "title": "Бесплатный мод FGNG 1.0 для GTA 6 даёт 120 FPS на взломанных PS5 Pro",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PUjBGeFBXMjlteFd2eTFidWpTYldjTGxEalVvSXJLNWtTZ1FpeUZBS0EwWVowMTNXd1JFRDRoa2o5eHNQZ0JQUUw1UlJsQkJaei1FTllFQlFYVVJXS3E0c3NsRGF4akJ3R1o1Z0tVcWI?oc=5",
+  "source": "Techora.ru",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T10:47:26Z",
+  "image": "",
+  "tags": [],
+  "score": 78,
+  "verified": true
+ },
+ {
+  "id": "103a7ed391e366f65c567bbcb43fd39820ead325",
+  "title": "TRT на русском - В Иране запретили продажу игры GTA 6",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82Q1NBVXRUTC14cjFUaVBtWGJ2NU9zRHF1ajJsLWZ4NkJQUkdYVkxVMkREYzJhV0JFOGFnVEpuQlp3ZTJGbUJjdnpxbzJCQU8zRUhnTWdRVTBqTTA?oc=5",
+  "source": "TRT Russian.",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T10:37:17Z",
+  "image": "",
+  "tags": [],
+  "score": 78,
+  "verified": true
+ },
+ {
+  "id": "7764e4f91a8cd68649741141a97d929746f21b78",
+  "title": "GTA 6 заработала с частотой до 120 FPS на PlayStation 5 Pro при помощи мода с генерацией кадров",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbngyWi1WdVg5dUNuUlZKMlBwZi1LUEVMaVhsN3Q2dVpURm94SjdXRmMwY3g1R3V2Z2ZpXzJwTl9icllFaXJhWGplQWc0R1VfNmFNQ3dhaWxpcWdBRkIzOVFONFFXandrQmFWNko2ZFdvTmttVWlOUEhsalA2RDItYUF0YTRGU1lnZDRwVDZXdTZGbkRnWVdRUnRiTUc4RkRSamhvb3FzOVVabVdVeFRQd2NrV0otaFl3WnVES0x3d3BVaFR2THlKY0M5amVrMlU3ZWhEUF9EdGFjY0FJcmNLcGZNMk7SAeMBQVVfeXFMTlgxSUt6MThPQXpJX25qdGFqYWZJVmYybDR4LTRZZG0yXzZOUGhQMi0ybERsTUF6ZnQyUVRweGt4cWpyRTVRV3dmbnBOdVBXT3hqb2dndGM2SkdaVEJHOF94QS11bU4tcGNhOVlVUzZHRjlQWVBQLUg2akd6cVVPeHY2VzQ3S3VzNEVlWmlESERCMVZXN3Q4SHc5ZmtqS1JJUTltVjVYbkRya3h5YVlIcDNTQV9oem5WTWQyRS1LX0hERjFoUVZNZE4ybC0wU2JWZjZVdEg2STJyaVppM0s3RWlWdTA?oc=5",
+  "source": "Overclockers.ru",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T10:34:00Z",
+  "image": "",
+  "tags": [],
+  "score": 78,
+  "verified": true
+ },
+ {
+  "id": "ffcbf375eccd4c8c248dc75e4afa828fec52a6f2",
+  "title": "Iranian Committee Bans GTA 6 Sales and Online Distribution: 9 outlets compared",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc2pVekEybE1GVWM3NXpydXJLZXZpcmNiVk1KdmRaOFdxQzJZNXVaY0Y1c1lJejdHbzRya29Eekt2Zjh6bjZkTUVmcF9QaGFqZE03Nnd2M2c3ME84ZzBsTjktYk8tcWpvNE03TEtDZDJFTVBrSE5wZHlYUG40NXJ2bk5tYTBVQVdzQjV4TFN6RnNhajJkM3JDeGtGaGlCaGFFREd4QmNkakgtNUZqTF96aHdnSmVfRXNXeHpDWmY5Z25VTVh2aVAyamxPcEU?oc=5",
+  "source": "NewsCord",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T10:22:42Z",
+  "image": "",
+  "tags": [],
+  "score": 77,
+  "verified": true
+ },
+ {
+  "id": "88dbbba6d66f4edc52b33aaba73cd3632dd4950d",
+  "title": "How to rob the Industrial Weed Grow while remaining Undetected in GTA 6",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX29uRFFmNE5pTzhjNkFTWTlkbmVtYTJjVWMzSU5lM0JWWjlTUWJkU2djcnFST29KSlVFRFduNVpTNWVEVDdNei1rYnI4VzRZXzdsTlZCbGpITzJxTDd3NjdjaEdYZDdBT25QVlZwX2VWa1dDUkFGbXlBbnJvOW9wVUs5UWhXOG1Qd2NQZFBLTF95UWF3ZUpacGRhTGZRcGZweE5Z?oc=5",
+  "source": "VULKK",
+  "source_type": "media",
+  "category": "guide",
+  "published": "2026-12-20T10:17:10Z",
+  "image": "",
+  "tags": [],
+  "score": 77,
+  "verified": true
+ },
+ {
+  "id": "606d0918ace00858c894abe02a9db8e57d91c152",
+  "title": "What We Know About Iran’s Ban on GTA VI Over Violence and Nudity",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYTQtb2FmS2owcUFGSHBuMGJrQlVxc2ItNVduMGdQcE50MnQzZmZ3Sl9xSWRkSHZ2M2dzRllDOFp1c1ZudFYza0xSQmt0ZFZmMzhZN1EtTGpTdkZjd3lRempuLW9ZSTJtWW9XVzR5UWp4b2wxc0VGTDdEVk9ZWGJnT0RlWHZNZkxGcGpVR3dGRjhiN2xyd3NlLUhPQTE4WXh0MDZlX1RkQThSdw?oc=5",
+  "source": "Around Prague",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T09:46:54Z",
+  "image": "",
+  "tags": [],
+  "score": 77,
+  "verified": true
+ },
+ {
+  "id": "2d2e3e313499c58c329f45d45867d51fd433487e",
+  "title": "Philippine Star",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PbWVraFZOMm5SQ1ZKZTVMSHR6RjNRb3ZuazlZS01BbWJLTXJ0QTVtWWM3MV9hNldDNUY1TUZlYndpOWNOT1BRQVoyWkZBWXYxMjVxWUNuY0wyMzk4YkRTYnpIT3BvVFlYWHhuZ29mdlE?oc=5",
+  "source": "Facebook",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T09:46:53Z",
+  "image": "",
+  "tags": [],
+  "score": 77,
+  "verified": true
+ },
+ {
+  "id": "e79560d7f6021d6c44dec1caa171a4c78f535ba4",
+  "title": "GTA VI gets up to 120 FPS on PS5 Pro with open-source frame generation mod",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOclgzQlZjN1BXOUlSZldOM2doeVkyUUpTOGZJRDZSYW85TzBvVmhERGo5LVVJV3h6ZHFMMW9IVFpnaE1ZYjZfTi1aY25QdmNrQk5TMExSbEdBemdnUjVaMjNqWlM5SkplV3J5bVU0RDVRUHdfN3B5dEdBNWZWZXg1Y3NPX2pZdzVRc1M3T0k1cXpEUmctZFdCNko2Q2UtUGdobUM1ZQ?oc=5",
+  "source": "VideoCardz.com",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T09:39:06Z",
+  "image": "",
+  "tags": [],
+  "score": 77,
+  "verified": true
+ },
+ {
+  "id": "a657e33d2c37d1953f92d73a4c9f7eb9355411b1",
+  "title": "Iran bans sale of GTA 6 over violence and nudity",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNGZvRjZyYjA3T0k4Sk14VE41T2RzNVdhdENmckk5YmJoUF9zWjZ6bHVtakNSZklRV1Q1STRkQVZYbng4RHU4MzJDaHFUX2NRRnZSOFQxODlqREk?oc=5",
+  "source": "BBC",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T09:37:08Z",
+  "image": "",
+  "tags": [],
+  "score": 77,
+  "verified": true
+ },
+ {
+  "id": "006f05c6a1ca79e4c74c4cbf6e6fa47790dd8a55",
+  "title": "Покупатель GTA 6 столкнулся с неожиданной проверкой лицензии на PS5",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT2ZNSzdRSmFTU2dFRmpMb3RXcnE3emhDaHJycjhkQ085YndDemNSbUM0Y3otR1Fkai1iNmh5c05acjBTNThPN0VTSng4QW81Q1ZDTXF6YlU4bHVLRDlUd0ZaQmFnWXlPRlN3NE5PNjBRSnp6bzR2cjNyU1JkdE1iUWc3WDFTNHEzODJJaU1LVUNVTjZSQ2c4TTI4ZlAxd9IBowFBVV95cUxNTWVyejFGRURTZ1lTQTl5NW84NUVhbVBsTFphWmNseGpsbDdFZUZmVVZyc2xYZmJVTGVMandlbVliN09UQTBzNXp5Q2Fkb1pqaUk1dE00OFJGUk1vNTRwRkM4Q0wyRVRmdEVTdWJROUNlcmNHXzk4NTVmS0VsYkpvcklxVTVobl9xV2d2SWFBSW9PMzY2RjZ1a0o3OWctLXhOanFj?oc=5",
+  "source": "El.kz",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T09:34:00Z",
+  "image": "",
+  "tags": [],
+  "score": 77,
+  "verified": true
+ },
+ {
+  "id": "0aa6c9f354fd4035fc8735916c697d52dc58087c",
+  "title": "Патч не помог: в GTA 6 нашли два новых способа оставить Лусию без одежды",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUU1hcDZNaFY5aUpMZmdVdzY1eGlOUC1BemczYWF6TDdjZ25YejFfS2ZfNFRWb3JDTEtXbjdfa0xOWElDVV83MUk2VHpkdXhjVlE0RlhhLUxSUXR0VUNYOGp2YVVmcmx4Vi1HYzR2MHN2VEl3bWo4TE1HUk5sZnM2bnQtVTl4TnVScnphMExpbV9JMW5rSFZ4RGxMSklIWVF4T2NZUldYb1haZlA5TVZyUnN1VGJZTWdY?oc=5",
+  "source": "VGTimes",
+  "source_type": "media",
+  "category": "update",
+  "published": "2026-12-20T09:32:49Z",
+  "image": "",
+  "tags": [],
+  "score": 77,
+  "verified": true
+ },
+ {
+  "id": "8f5f91e00f1429e4c6ed0ab6a7ba1bd1da296da3",
+  "title": "GTA 6 выиграла 9 номинаций среди фанатов PlayStation",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUjhhbEhRd1d4eDNxdGk4RHR0cWpUN2VYdDJ3eGl0b0NWcHVuZVVlMDZ4UlV0WEpiMjUxWUR0bzJtNkt1T0dnQ3BVMmpySEhqUXZ0RExvYnlMLUFBMlQzcmQ4UjVZUC1RdzJ4clE3czg3SEN2ajRuTEd4UVJGSjBsc2s1UTZUZVBmVzROOA?oc=5",
+  "source": "Plugged In Ru",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T09:24:00Z",
+  "image": "",
+  "tags": [],
+  "score": 77,
+  "verified": true
+ },
+ {
+  "id": "4fdeb7f25a8fbdbae4d9d53e04441e6ee56272bf",
+  "title": "Разработчики «Ведьмака 4» вдохновляются игрой Red Dead Redemption 2 — особенно её открытым миром",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbDgxOUY2UkJabFRJZUpJWE5aUU9yeUp6NWN5UWRwZkpjSjlUVXRsVkl1ZjBZbHJEbzg4QndBUHJYMWJ1X3RvaXhJakEydUhXNU5jU1M4a3p3aHFJSENIVFFTbWNhY1kxVmNPMHVlanFud1VOemM1eE1Ba1VKb2pNNVl6NGFHV1BfaXpaeVJ2YUhhd0hEcERxQVNYQi03YXNtVUpjTFVralZ1a3p3cWMwTFNJOE1YbWc?oc=5",
+  "source": "RB.RU",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T09:00:00Z",
+  "image": "",
+  "tags": [],
+  "score": 77,
+  "verified": true
+ },
+ {
+  "id": "32ef43902b5695bfd80affcdd5c63593d06514e8",
+  "title": "GTA 6: Complete Car List – All Cars and Standout Variants",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOekJwOFFvdHB4bkhDM0tpdzBaZHdKei16RHZrSUptQlZiMENLclZ5U04ySWpjRlVteHRYcldmbFdyS3BzQTNyS3FVQ0xOT21MU2t4emFiMHkxM1VXWmpieE4zSXpDR0VrYXVtRXBhZklOMUl1eDM2eTIwZnFoVkRzblVWd2pSTkE2MmVUQ3Q5d1UxOXBVSzVvb1hmYTdodw?oc=5",
+  "source": "KeenGamer",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T08:31:15Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "fcfb4eb8155e55dbba6562e77a098f4de0be46ad",
+  "title": "Rockstar Games has delayed the launch of GTA 6 multiplayer to summer 2027.",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnpzVE1JdjdoeGt1SWQzYUZ5NjVCZkw4dFFQaW1pSE9OTHR6UnVZOFN2cjVTMnR6UkVXbmw0aS1FbHRRUDRPSmp2c05vbEFkSk5xbGN0M0t0RW54a1F3SFVoc0tHTHNDY3JpTGdZQWpCM2tKWUFQUkpvWnpkQU5yRkplelktSTJjOUJvc3Vjb2hYV0RWODQ2clhROGZma3c2cUE?oc=5",
+  "source": "GameGPU",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T08:23:33Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "518f192d599cc759c41ee04ef4656f856e64f080",
+  "title": "Rockstar Games перенесла запуск мультиплеера GTA 6 на лето 2027 года",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEN0OHZtVDFESzY2bmd0Rk81dHZUX1ltZi1wMnpSLWctX1M5RXpBMWlOYzEzdTNjVzhfc1U0aWZsS1U5UlcxZVJwempWYnBTcnZCN3R5c0F6Yk9YME5PVFZPSnUxczJyUjBOZ2hhRHFnOEhDWVdQTHR6RzFtZU9PQk9obmlDMHBXa3BySnVpR3FqeDR1S1ZMWXZHSVJGUQ?oc=5",
+  "source": "GameGPU",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T08:23:33Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "e0a6e23a684b6fb5e9071e26e4ea5b2c7eb5c157",
+  "title": "One More Hit And I'm Stuck In GTA 6 FOREVER",
+  "summary": "My little brother crashed into me again in GTA 6. Now I can't remember what my house looks like. One more hit, and I'm an NPC forever. An original animated story by Vice City Dispatch. The gameplay on",
+  "url": "https://www.youtube.com/shorts/8znK_v7lr08",
+  "source": "Vice City Dispatch",
+  "source_type": "youtube",
+  "category": "video",
+  "published": "2026-12-20T08:22:28Z",
+  "image": "https://i1.ytimg.com/vi/8znK_v7lr08/hqdefault.jpg",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "65dd80f09520e35ef6546fca66c5b0e0b1ee4635",
+  "title": "Shafaq News..Iran bans GTA VI sales over adult content",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNelJ4RDJXczVpdmdOaGdnTGRWUkVlaF9kUWlpREVKMThHb2RZcEZ3dXczdVlCc20ya3Noam41RTMwbXJzY2swSkNrQkU3Z09CRXZZQmFuYUZCWE05WU9wMWFkR1liaG5qTEJLUWNScUQzTldtYmhqV3VyNE00OTVZeA?oc=5",
+  "source": "شفق نيوز",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T08:19:04Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "5794442d60f0d30c79724c332970b9efcf7f8782",
+  "title": "Iran bans GTA VI over violence, sexual content",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUx4NjF6aVVhU0ptblV5R0JnM01FMGpmSzYtUUFMVXhzaFZ3QjdVVU85ZFVtZFpFOEFiOFY4ZUxTZ3hwWVNoVWlnUVdkbzJLT1ZBdjFSWjFic2dIbVozTGZtZEZEWVBvd2xzVVY4VXBhZWswS3gwRWkwV3VLVXI4aW9rM2hibGFEeXJFVG9kcjBScXpqbVJ4Y1Y5cjUwQ1p1Rm1hV3VaTTl0NXV1ODdyZFUtSUNjcjJURXhjNUZXYkp0RTTSAcgBQVVfeXFMUC1RSl96OGtfOUpCNm5CU3BRRmx1cXRCUkVmdnhRNVFNRU1UUWJsaFJ1c1FLX2h4LWZSNGNTWGROa3JIY1N2VlRWdHphOW44dzVCeTMxMkMwRTEySDI5amhKLTRleFJTVVlIakVkaXJKNzRSMkhTMzI1MkoxMkZFVnpBVm56MGg4M1BHa2wyVnRhYXRNbTE0NlQ3aDVwdFVIdndhYkxlUXd6QkhjRDNzYXFkUjluSHpZSkRrdVR6aUpiTkQ4MDdOZEo?oc=5",
+  "source": "The Times of India",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T08:16:00Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "4dfdcfa389e76353d8f1f1851d4e866307bf580c",
+  "title": "Iran bans GTA VI as regulator cites criminal content",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVmtTYjZkMGpTSEVpWWs3V251NzlCMkVuQ1ZaSFR3SHQwWmxtSjB1dC0tM00ya3VkeGlmMS1CY1BDQ1l5YkxfLTllX3BsVnR3RVVZbExBckgyZmFVUEhBdHppVENVR0w4ZXVWZFdxZTNCWnk5VjZjX0Z6Mm44VWxYZ2hQS3A2Uk90X2ZudjUtSUM5b0NaUmYzRHcxQ3c?oc=5",
+  "source": "Türkiye Today",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T08:15:35Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "de33cbd4d3423a6fa294f160033c1ceb6cdd5085",
+  "title": "Fans use AI to run an unofficial version of GTA VI on PCs: Read Take-Two Interactive’s takedown notice pu",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUm94TGhGUTZLRUJZdkxTSGFFYWd1S3hwVC1KbjB2ZEluclhmWFJQM0JIbnYxT2owZEtuR0RWUWtIdWZpVl9KeVNtaGhhY2dFRlVzUG15cGdKMk9aV19fVjFBcWFnM3ZDSU5vYXRRQjZFZGhiRTlHbWFfclo4ekF5ZVlEZDFyV2RzdWwzVzVrMENXbFlLeVUySUpxaVhENGJmTWFqZFMyWEVkLUo5aU5pMGlXaWs5T2wwT1duRXhKcS1BR3l4QkMyYmhHT005TFVMUnhrWS1LRzFJWGpBYTVzT1JaeDVuRm5vaThyWTh3Rnd2T1VxaW1jNk5qS0wxakpVcUlXQnJlbHpOcHR6bWxzRkw2dnNmVVFhTVJRM2phQ0RhRS1uRHAxczBVY2czVmp3UTlOdGg4WHlDNk5razQya9IBxgJBVV95cUxORlVZc1B5RWRiam1xdExlUldqUVg4N2hzdFF2SWYxMkpIMWYzNWVSZUtyenJBNVpQNXZBLU9wMzZiNGx0T1ZldDVEU1VpNDRjRVJQeVBfamZZZXBNdFBnc1FoQi10Q0RHRjVPVDhub3RPb1h6b2prNlMzcWQ5T3d0OTRMVVBaOXU1VGhMN0FzcVllcWhidHhsM1JiZGVJamhhcU1KSWlsOEFJSlg3SzZhMnR6Y0I3WXFXa1dBaEoyNXZuNldPOFhhMEY3VmpHUk83ZFFEN1gwRU1ydWl4Q24wU1ZSa3BKQkRPejZrSmRPdGhjZ0tuMFRkZ0tPZjc4ei02em14c2ZIRlRKa08zaDZmaVlBbWN1YjFuVkY4SWlPR2xiWGF2SkdsZ0lUemJHNjVZWV8tbk5PbHFIX2FMOWkxUFEtV0lZQQ?oc=5",
+  "source": "The Times of India",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T08:06:00Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "f35a8be26b111f0fb4ff59ccc646631ace316c8d",
+  "title": "GTA 6 Gives GTA 4 A New Ending 18 Years Later",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QTmRwUG5Ra21ZanNQLVV5bm1HQ3kzbFY4bFV0OUw0S3ZacDd5X2FKRHhSV0ZISjdObDRYSDU0dVd6UGhUVEZELUFyTTk4U3Fpbk5SYWR4ZFBXREVKcGhqLU9DNVctb1lGWkNteg?oc=5",
+  "source": "ScreenRant",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T08:00:17Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "544df3d074baf8e1719ad1d9e36e6d0a55ff3b28",
+  "title": "Iran bans GTA VI over violence, nudity and sexual content",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOGdCMWZweDBiS0NQbDRBdWhJUmtyZFZGMlNaY1d2eTBjWWtZOUY0cnZtUGNtNFo1anFaVmhsWFJDZU1NZlBZdEtlWVZIRU8wT1RKb05aQVF4LVNLbkw0am5XSlhhU3BlY1BNVUh0X29UM0p2UkgzZnJxUUxFbTVrNy1kQ2cwZnptVWZ1OE1FdUI0Y2huUzVqNEtodHhMRnRrLW1mUNIBqgFBVV95cUxPemxwUEZCZGxKZVVsXzdmMnpCQ3BOMTZSV05TMDM5ejViazlidUZmbjRsX2JOdDFpcEQzVmtGZlRNMEdwNWtiN2Q4LW1vZENWSVptbXZ5NWFLajd0amJTa1FYQUpueFVyQWZ0NENtaWZFR2N4OUdUeks2N2FNSGJRYmc1d0c0cnhjTERYLV9CaFFvRWgzcGh2RUx6cC0zTjRhQ3NzOUhISnpCUQ?oc=5",
+  "source": "Firstpost",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T07:56:38Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "e2023d6ea1cae970601210c73345994b5c98827c",
+  "title": "QUICK TAKE | Iran Bans GTA VI Over Violence, Nudity And Sexual Content: 7 Things To Know",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN3F5dGVtYUR1ZUpZZXNxa2x4TU1VZWZqUTZ5YWstRmdBM21FSGxmSHN3aDE5TjZ5WjA1Q2dOanVjOVJUWjlLTXIzVHpmdUdiUTNaZnJ5VlprcGsxTGROQkNoMThIRzRXb1J4RktoODRBUkdBeXFvcS1XMllhY2Y1Q1FlaGw2WnUzdHJCR2czZ1Y0Unk2ZnR5VGRDdmZONzNSYTJCTExldDNiZDVIQXdhOUFqUExvNlR6MXc?oc=5",
+  "source": "Open Magazine",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T07:50:43Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "5d8d5e2938a03c1fa988e5278c45d2e4b7cb9521",
+  "title": "Iran bans GTA VI over violence, nudity and drug use",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02MUVGMXhYNjctM2lJXzdONHZDSzBXRzBVRnlRbl9Qd21aZ1FqOFNNV3I5U3RLN211WWpB?oc=5",
+  "source": "Howl.link",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T07:42:31Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "a7afa613ee058da253243f252fca0038d2d372a7",
+  "title": "Зельник начал рассылать досудебные претензии авторам фанатских ПК-портов GTA 6",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGFzcUI1QU5PT2VKUkxMOXNDQkY2bS1xLVAzQnFWaDlicVVIM0ptNHp4cUp5Q3VzNHFKX3BUMDA0Rl9aRjFlNzhkU0JsR3YxWXJKNGZreTVqZ01laXI5NXJaRDZFRDdjczJCU3owSmFUVnE3bmhzYXlaQ1R1akdPVHlXa3A5QXZCdWVoZ0ZDSjhpTGtoZFB2U2hpSTJsVWlUbGs3bzI3QQ?oc=5",
+  "source": "GoHa.Ru",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T07:40:39Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "934220d24deb4f124a383b71a13d7a9744d897ed",
+  "title": "Шесть часов музыки и прослушивание вслепую: звукоинженер рассказал, как сводил саундтрек GTA 6",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjQzMXg5QTM2UU9RRjA5WHZ0dW5zQ1hDa1IwRVlvbE9Rckd3d2lpQkQxcnJzZVl1aFQ4SnY1Y29vWmN1QXZOSDZRMU1EZWpQcWszd3BfQnZNN2VjSkVrTXkwYVdHRWMyM2R3VGE5ZnlNNzhxUmRoZ3FtaUYxdFpGRDlqcGpydkx6YTNsZjduM2FQN3pRSWtJcEVDN1ViRkpsY0ljWjRUcmRUVHd4alFfNks2MUtET2lWYUo2TWhRUDhGeS1yZThHdA?oc=5",
+  "source": "VGTimes",
+  "source_type": "media",
+  "category": "guide",
+  "published": "2026-12-20T07:31:37Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "7ae9657e947bd10c805cc4e335833e45ba4ef932",
+  "title": "GTA 6: Pfister Growler Location",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WSGlaaUZyQ2I2bmVRUzZLVjdCRWx4WGZTS1l0Y1E4N0laNUFoMkc2dTBIM0JCLTY0dWR0MHJTRUp3R1lWaGczYTAyRUpPVXc0Wmttb3g5VjZPM3BiYUg2dGRsY2VwRHZVYWxGaHJ1bTY3QmRmeXJENmYzUV9RZw?oc=5",
+  "source": "KeenGamer",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T07:30:37Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "a3fb0b7c2718d11bf07f89e444cdd1de2f42cded",
+  "title": "GTA 6 спустя три недели после релиза продолжает занимать 55% игрового времени своих игроков",
+  "summary": "Согласно новому исследованию аналитической компании Open World, спустя три недели после выхода GTA 6 по-прежнему занимает 55% общего игрового времени её аудитории. При этом суммарное время, которое игроки проводят в играх, сократилось на 39%, а...",
+  "url": "https://www.playground.ru/gta_6/news/gta_6_spustya_tri_nedeli_posle_reliza_prodolzhaet_zanimat_55_igrovogo_vremeni_svoih_igrokov-1901441#utm_source=rss&utm_medium=referral&utm_campaign=news",
+  "source": "PlayGround.ru",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T07:27:25Z",
+  "image": "https://i.playground.ru/e/Ox9lefpHxPWx5iLVEW9MUA.png",
+  "tags": [],
+  "score": 70,
+  "verified": true
+ },
+ {
+  "id": "0e2f7d00d823f4061fc22cdf8b00d3a7ccfb483e",
+  "title": "‘Unconventional relationships’: GTA VI banned in Iran over violence, nudity and explicit content",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTDdPbG14Q082SEJkTXFfanRpQk1vUVl2Ymp2TExPZUJSZWFsZVplczc1YTUyWDk5bTZ6aVVRMGo2emJGZEhWYmZGSmVSUnUwOURETVAzYWJFd2hMZUlqNnBCTVp1emRURW1YRUQwWEYwNGZna0dhUDZrRlVaSEQ5UGZjX0NaUjJ2YTkyVUlGMUk4dXRZMUhuWTgzVXpDWFlzWjVDS3pIWmNXa2k5X0xuQ1hGVXc2QVM2UHd4cUdkV0tkUENqeWhiWW5makFndllZU2RBbF92aWVaUjDSAeABQVVfeXFMTlhzZi1VcVpNV0laTW5OQ3AwcmlYTHlGMkt6X3RoM3JncU9TcGFEVkNrYlg4TnJOX1QyV1NmdEU1eXpmM0hHWWpVNy1VZzJ6by1ZelV1YU9zYXNDMWc4Mm1sYkRYcXdxMVN5QWMxS1VKYTFSUkRlZXFQVno1bndTaXo0WE5pVTBaMVAwTDJRZHBnZGQyS1R2VklOZDRqUlZpQ1ctRDJYRXdBWExEcmtQenhqTTJwMTIxWHgxVUNLMmRpX0Q0Mktla3k5VV9MZkNiUlVON2hHUm9UTC01blAweEQ?oc=5",
+  "source": "The Statesman",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T07:25:00Z",
+  "image": "",
+  "tags": [],
+  "score": 76,
+  "verified": true
+ },
+ {
+  "id": "5b2978b96f788758771111fc0b3e447b92d72e2e",
+  "title": "Иран запретил видеоигру GTA 6 за «насилие и обнаженность».",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQMGpIMWNJcVB4LXlsZDhYdUpSODJ6ZDItc3FPaE1mdktXYzJDS0lRdkhrUS16ZkdmMUppQTlOa0VjLUNVT1UxYm1jeFFIWGxYWmx5MzZMSnBhYWtCYk1vbnVlNnNJcG5DWkRVaWJPZmpxaXJ3WFlCNjZRYzRrWkRNanlTQ19HRnpHMGtkMmZYcWcxcUZ5REdBeTVUSUh5TzZOYTFsVlVMRzEtcXVsMjMxNDZoU3JJdy14dVlaTHRINDRfeEpXeGNmVk10SlliWG92SUtHMG1xRG5pZkxhaEt4NzEyeWowSDc0Q21hV2s2Nnh1czhKcmpJYzQwTU1KMlpGZHlpRTh3akY0OWc2LWx0a09jcWFBOVB1dERjckpqZmxVV1hXV013Vk1hNDlLOWM4YU1KVFNmZ25qSVBhNFFYTUJhUXAxQ1NQVE1MYmNkbW1uNnBtLWZiQUVZaFoyRkY2NEJaM3VsLWduSVpuTlpsblBPZWhvWkZuSnhPSjFsMTNGckN6OFZGa3F2WWc4RzVveXpUZ21ncVBtV1lrOEVhVFJuUmVJSlNMTldjdmc2Y2NvMmlFb0NYV2doRjdRZzBoUXJyXzQwU3pLLXhuREdMOHNB0gHaA0FVX3lxTE4tM1Q0bHVMcDJxWnJGa001bWJsQ0VVRW9MUXEyTEwwMW1OMlBfaHhKUzk1Q3h0a0JiMkFVZWZPWXl6SkVpR1F1RzlSSDNZeXh6REV0Rlp2LWpVaHZDT2tnS094UGpJTTJvODIyeTMwRFFjX3YwWmVlUDR4RkY1UERNekNyWU9GVW5VWGNEWnUzMlMxWmphUHNaaGJNLUx5UXBDdnR3SlpCNlZMQkloYXhWXzY1c21qZHZzb2NMMzFyOTItd3FqNFh4Vl8wM2pBcTVSNlA0YVYxempIaDk1Y2Izb1hmRW0zbFBkUlRMd0VCb0tuLWc1cVZqY0NKM20yUkxaTExZWTRpSEg3clp2Z3I5VzRBeXk0ZzBNRXhmTDJOdXE4dXNlSjdhX3BMME9yZkFkd3Z6dmw1RTR4SjZDelBZV2NaZFIwR3lzNjNObXFvN29FREptY3NST2FSSHRMMkNzelNvYkZiY3RmZlNuRDkwU2gyMXVUMHZVSGViVHAtRnVycVNEa25sb2dVQ3FPWUtiLVdvSGdqRFhhb2RKSElLNmYzOTBUUVdueDZ5UDNwV2k2VUp4NDNpT3FQZi0tOTNZSUFicE1HV3BTRnd1YUhMNjE4YmFhWmFEZw?oc=5",
+  "source": "L'Unione Sarda",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T06:47:38Z",
+  "image": "",
+  "tags": [],
+  "score": 75,
+  "verified": true
+ },
+ {
+  "id": "c18d11398f74ecdbf9cbdccdcf44c7c0089ac415",
+  "title": "Iran bans GTA VI over violence, nudity: Regulator",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1nWk45ZmtFazJtQjlyclpsV1hMWWtLXzNJazlKY3lwZmp0UnUyNl9qZmZqSTh4bUt3VE0xVnpSdGFHY0tFUXVDOE5PZw?oc=5",
+  "source": "The New Region",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T06:47:08Z",
+  "image": "",
+  "tags": [],
+  "score": 75,
+  "verified": true
+ },
+ {
+  "id": "a972d23fcb71469122117666378c582cd035501d",
+  "title": "Will Rockstar Actually Make Single-Player DLC for GTA 6 This Time?",
+  "summary": "Get 10% off all GamerSupps products with this link - https://gamersupps.gg/tgg Saukko505’s video on GTA 6 map expansions and DLC https://www.youtube.com/watch?v=zzsGtSd8Jsg Dan Allen Gaming’s intervie",
+  "url": "https://www.youtube.com/watch?v=_dbgDVxO18M",
+  "source": "TGG",
+  "source_type": "youtube",
+  "category": "video",
+  "published": "2026-12-20T06:45:48Z",
+  "image": "https://i4.ytimg.com/vi/_dbgDVxO18M/hqdefault.jpg",
+  "tags": [],
+  "score": 81,
+  "verified": true
+ },
+ {
+  "id": "d8c6f637e89b62a78635598fb4f85ba04168915e",
+  "title": "GTA 6 GPU Tier List: 70 Cards Ranked Against PS5",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNnRYN3pNT1VTMHVXQ3pZSUMtWGNLMjliOXVKbzdtYlhtSWlTTlZwLXVOVEhwMmJpV19MWFpBLU1kVkwxcXlGSFo0elRudnNKU24xb2hpU3ZtUkJvTFozWFJ0Smp0cF9lVmd3SnczSDlXUndwWDVpU0Ftb2R3eHRWMWtkNy04aGVYbVVkVXJLSk1EV0hoNjM0cUhR?oc=5",
+  "source": "shattered.io",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T06:43:17Z",
+  "image": "",
+  "tags": [],
+  "score": 75,
+  "verified": true
+ },
+ {
+  "id": "1182f29b5de1a89ad55d3a65a4649d2c2c0ee260",
+  "title": "Project Whiplash потерял двух разработчиков: Take-Two начала рассылать иски напрямую создателям",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRHlxTVlFallUenNrVHl0OXpvQWRxbG13bEtqbk5kN0dYb2FVXy1LN2lDZEtaUUtGMUR4NmU4WWNocFFSWU1USXpKUUMycjNZbG03TTdHRlREeTVRb01DU3dPRUpKSWpoX1EtQnZudHpZeDdhVFhSeldybTRlYUZaOEFXcGdfZWtiY045cWdQQm1MR2tGQkZmb1JaNE5tU1hVenlkNktCOXJnQXVTcVhZbWl3VGM?oc=5",
+  "source": "CyberMeta",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T06:28:36Z",
+  "image": "",
+  "tags": [],
+  "score": 75,
+  "verified": true
+ },
+ {
+  "id": "1e98d8266e3636303c42c574ce662191f6605731",
+  "title": "How to Open Bank Vaults and Rob Banks in GTA 6",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNXFxcUVDdVBMSUxZZFN6UVVCWG5uWDVrMWpnVnpZakEyYXE0Yk9oSTdfUVQtOWYwQkRLTlR4Q0NEUmpIY0pWa2R6QmE5cVd2RHNSeFBKcTNCbUJvYU05VzFCdURiTnFWWWVRQ1RlUGN5UXlwcTM2VHdrNU5pclFVOVNB?oc=5",
+  "source": "VULKK",
+  "source_type": "media",
+  "category": "guide",
+  "published": "2026-12-20T06:26:54Z",
+  "image": "",
+  "tags": [],
+  "score": 75,
+  "verified": true
+ },
+ {
+  "id": "3f7a29afc2fec262845f3e35f9ed74b10aec935d",
+  "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObld3d2hOMDRLWi1TSGZSR1d6aFd4UWlhd0FzSzhpSHY5ZFZWWlNNVlcwRkFRTTFndDZmczd1ODdYTDRJOE9yUUJTZWJTX0ozQzdQUjRFWTVpblBiZlJJakZYbHljMV9aWlplRXZpRXVtNjVYd1lqUUNRdGxNOGw4dDVGSHpUSnZIMHBXMjZqTXVuYU9iVFhVVWFVeGI5djhZblE?oc=5",
+  "source": "CNA",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T06:25:56Z",
+  "image": "",
+  "tags": [],
+  "score": 75,
+  "verified": true
+ },
+ {
+  "id": "2c8800c64d19d1f380f428f6f3b8d170a42536e6",
+  "title": "GTA 6 Exploit Lets You Register Tanks and Armored Cars",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX29oU3N3dlUwcmM4ZURLNV90NlVzZ0hRZ2RidTFoXy1mUmtHd09mOXpFMGxpNVk5YjRIQWdIUkMzTVhxcVZ0OFE1U0hQbTFRXy1hSnphNVZOVWJhWWlVZXhlQTdpbkpUdXllWXlJaWNQc2UybEZCWENIcllBWkx4d0pMc090bTFIMTNXcExZbw?oc=5",
+  "source": "destroy all fanboys!",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T06:12:22Z",
+  "image": "",
+  "tags": [],
+  "score": 75,
+  "verified": true
+ },
+ {
+  "id": "e9b40e618fa5df55e23d90caea791e381978c01c",
+  "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFowejNKMkRKWjdJMFJHcVVIU1lxZGp5cDdneHlISERidU5tZjNPcHIxYkRRQkVvUDVyNXFQaENNSzFUTS1KaXY3Y256Q1ZyR3JkTnNHT0hkM0p5U3paRGpkekRPT0ZRN3VhZlBxYkRaOENDOVMxSzRwMkdJb05CdGtadGVOYVZwb3hTRURZaWxvSWY2RXg1dURRdGpNeFMt?oc=5",
+  "source": "Arab News",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T06:11:58Z",
+  "image": "",
+  "tags": [],
+  "score": 75,
+  "verified": true
+ },
+ {
+  "id": "0abd57f32588443513c5037f9154177ca99b21a8",
+  "title": "Iran bans sale of GTA 6 over violence and nudity, gaming regulator says",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEN4S2VrcndkUFlRYkx3Q2ZxSm93aUpGU3JJc3QyYXYyT3dxM2dGQ1pQM3NXU2d1RGU2cmZzbjFtMU5UWE1sd2F1NG96QnI0R3JqZFZWNTJjX3M4RnA3ZlJSdVZaUGZIMTF5QlV3Q0JRczRCeVVPbGRQR1NHSk1pSWZhQklYa21aS2MyM2hPdS1aWUlDMFA1VzhSWnE2X3JzZ1NFdHhjU3d6R2MxbDJrRHRZS19QTGJNVEg0VFY4UUNSUQ?oc=5",
+  "source": "Middle East Eye",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T06:02:00Z",
+  "image": "",
+  "tags": [],
+  "score": 75,
+  "verified": true
+ },
+ {
+  "id": "7e853ae538882ec58240e4ec7f7c6d7091768db4",
+  "title": "Iran bans GTA VI over scenes of violence and nudity",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96bzNGSFhoaTM5Y2ZXbzBIZFJOYUpVdk43emxwU2o4eGpSYnF6RlpyWU9BcUJ6dENwcFVsRlFocmdIT3J2MGtxZ0xIX0lMWS1KV0FZWlVqXzY5Z2FFcGRHbTZLRTNZcm53SHV4Mg?oc=5",
+  "source": "Ynetnews",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-20T05:57:36Z",
+  "image": "",
+  "tags": [],
+  "score": 75,
+  "verified": true
+ },
+ {
   "id": "0ec4aa9fdc62b007760c322f07a3cbddbe131905",
   "title": "GTA 6 Online release date: summer 2027 or later?",
   "summary": "",
@@ -10,7 +654,7 @@
   "published": "2026-12-20T04:58:15Z",
   "image": "",
   "tags": [],
-  "score": 78,
+  "score": 74,
   "verified": true
  },
  {
@@ -38,7 +682,7 @@
   "published": "2026-12-20T04:35:06Z",
   "image": "",
   "tags": [],
-  "score": 77,
+  "score": 74,
   "verified": true
  },
  {
@@ -52,7 +696,7 @@
   "published": "2026-12-20T04:01:00Z",
   "image": "",
   "tags": [],
-  "score": 77,
+  "score": 74,
   "verified": true
  },
  {
@@ -66,7 +710,7 @@
   "published": "2026-12-20T03:00:00Z",
   "image": "",
   "tags": [],
-  "score": 76,
+  "score": 73,
   "verified": true
  },
  {
@@ -80,7 +724,7 @@
   "published": "2026-12-20T02:46:00Z",
   "image": "",
   "tags": [],
-  "score": 76,
+  "score": 73,
   "verified": true
  },
  {
@@ -94,7 +738,7 @@
   "published": "2026-12-20T01:36:09Z",
   "image": "",
   "tags": [],
-  "score": 75,
+  "score": 72,
   "verified": true
  },
  {
@@ -122,7 +766,7 @@
   "published": "2026-12-20T01:10:00Z",
   "image": "",
   "tags": [],
-  "score": 75,
+  "score": 72,
   "verified": true
  },
  {
@@ -136,7 +780,7 @@
   "published": "2026-12-20T01:00:00Z",
   "image": "",
   "tags": [],
-  "score": 75,
+  "score": 72,
   "verified": true
  },
  {
@@ -150,7 +794,7 @@
   "published": "2026-12-20T00:49:00Z",
   "image": "",
   "tags": [],
-  "score": 75,
+  "score": 72,
   "verified": true
  },
  {
@@ -164,7 +808,7 @@
   "published": "2026-12-20T00:37:00Z",
   "image": "",
   "tags": [],
-  "score": 75,
+  "score": 71,
   "verified": true
  },
  {
@@ -178,7 +822,7 @@
   "published": "2026-12-20T00:02:25Z",
   "image": "",
   "tags": [],
-  "score": 74,
+  "score": 71,
   "verified": true
  },
  {
@@ -234,7 +878,7 @@
   "published": "2026-12-19T22:11:00Z",
   "image": "",
   "tags": [],
-  "score": 73,
+  "score": 70,
   "verified": true
  },
  {
@@ -248,7 +892,7 @@
   "published": "2026-12-19T22:10:25Z",
   "image": "https://i2.ytimg.com/vi/QFd8pEAUNS0/hqdefault.jpg",
   "tags": [],
-  "score": 77,
+  "score": 70,
   "verified": true
  },
  {
@@ -262,7 +906,7 @@
   "published": "2026-12-19T22:09:24Z",
   "image": "",
   "tags": [],
-  "score": 73,
+  "score": 70,
   "verified": true
  },
  {
@@ -290,7 +934,7 @@
   "published": "2026-12-19T22:05:15Z",
   "image": "",
   "tags": [],
-  "score": 73,
+  "score": 70,
   "verified": true
  },
  {
@@ -304,7 +948,7 @@
   "published": "2026-12-19T22:03:15Z",
   "image": "",
   "tags": [],
-  "score": 73,
+  "score": 70,
   "verified": true
  },
  {
@@ -346,7 +990,7 @@
   "published": "2026-12-19T20:30:31Z",
   "image": "https://kotaku.com/app/uploads/2026/11/gta-6-1-1280x720.jpg",
   "tags": [],
-  "score": 72,
+  "score": 69,
   "verified": true
  },
  {
@@ -360,7 +1004,7 @@
   "published": "2026-12-19T20:26:34Z",
   "image": "",
   "tags": [],
-  "score": 72,
+  "score": 69,
   "verified": true
  },
  {
@@ -374,7 +1018,7 @@
   "published": "2026-12-19T20:05:57Z",
   "image": "",
   "tags": [],
-  "score": 72,
+  "score": 69,
   "verified": true
  },
  {
@@ -388,7 +1032,7 @@
   "published": "2026-12-19T19:41:48Z",
   "image": "",
   "tags": [],
-  "score": 72,
+  "score": 68,
   "verified": true
  },
  {
@@ -402,7 +1046,7 @@
   "published": "2026-12-19T19:37:26Z",
   "image": "",
   "tags": [],
-  "score": 72,
+  "score": 68,
   "verified": true
  },
  {
@@ -420,6 +1064,20 @@
   "verified": true
  },
  {
+  "id": "02a90cb14cf5daaee536e5d5a81d8d6ede5d2d5c",
+  "title": "GTA 6 Hides 7 Movie Cars — The Real Ones Cost Up to $297,000",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0ZVVBaGE4aE8zOU1kRERFZXZwVWppZjRkQ1RnZ0lYdkNWdDdadHVleFFCdjRFYzJwXzEycV9YOHdSUUFCNDBibXJESHpjUVVYT0N2aS1TVG1RVmVNOTl1WGZNZjZQOUNkU3h0QmdMSGw4NXVZ?oc=5",
+  "source": "HotCars",
+  "source_type": "media",
+  "category": "news",
+  "published": "2026-12-19T19:00:14Z",
+  "image": "",
+  "tags": [],
+  "score": 68,
+  "verified": true
+ },
+ {
   "id": "82e6bc85ada3e6edde334e7c08bdeac5e621ab7d",
   "title": "Is GTA 6 10 Years Ahead of Every Other Game? - Review Crew Clips",
   "summary": "Did Grand Theft Auto 6 just set an impossible standard for the entire video game industry? In this clip from IGN Review Crew, Daemon Hatfield is joined by @any_austin , @bandercoot and game developer",
@@ -430,7 +1088,7 @@
   "published": "2026-12-19T19:00:13Z",
   "image": "https://i2.ytimg.com/vi/IBozFeBhAJ0/hqdefault.jpg",
   "tags": [],
-  "score": 71,
+  "score": 68,
   "verified": true
  },
  {
@@ -444,7 +1102,7 @@
   "published": "2026-12-19T19:00:00Z",
   "image": "",
   "tags": [],
-  "score": 71,
+  "score": 68,
   "verified": true
  },
  {
@@ -472,7 +1130,7 @@
   "published": "2026-12-19T18:59:21Z",
   "image": "",
   "tags": [],
-  "score": 71,
+  "score": 68,
   "verified": true
  },
  {
@@ -500,7 +1158,7 @@
   "published": "2026-12-19T18:32:57Z",
   "image": "https://i3.ytimg.com/vi/NdY1B4GaDMM/hqdefault.jpg",
   "tags": [],
-  "score": 71,
+  "score": 68,
   "verified": true
  },
  {
@@ -514,7 +1172,7 @@
   "published": "2026-12-19T18:08:56Z",
   "image": "https://i.playground.ru/e/cqy73IGc2x_gY3zqhoJ5Kg.png",
   "tags": [],
-  "score": 65,
+  "score": 62,
   "verified": true
  },
  {
@@ -542,7 +1200,7 @@
   "published": "2026-12-19T18:04:24Z",
   "image": "",
   "tags": [],
-  "score": 71,
+  "score": 67,
   "verified": true
  },
  {
@@ -556,7 +1214,7 @@
   "published": "2026-12-19T18:02:51Z",
   "image": "",
   "tags": [],
-  "score": 71,
+  "score": 67,
   "verified": true
  },
  {
@@ -612,7 +1270,7 @@
   "published": "2026-12-19T17:50:33Z",
   "image": "",
   "tags": [],
-  "score": 71,
+  "score": 67,
   "verified": true
  },
  {
@@ -640,7 +1298,7 @@
   "published": "2026-12-19T17:49:03Z",
   "image": "",
   "tags": [],
-  "score": 71,
+  "score": 67,
   "verified": true
  },
  {
@@ -654,7 +1312,7 @@
   "published": "2026-12-19T17:46:28Z",
   "image": "",
   "tags": [],
-  "score": 71,
+  "score": 67,
   "verified": true
  },
  {
@@ -794,7 +1452,7 @@
   "published": "2026-12-19T16:39:27Z",
   "image": "",
   "tags": [],
-  "score": 70,
+  "score": 66,
   "verified": true
  },
  {
@@ -822,7 +1480,7 @@
   "published": "2026-12-19T16:34:41Z",
   "image": "",
   "tags": [],
-  "score": 70,
+  "score": 66,
   "verified": true
  },
  {
@@ -850,7 +1508,7 @@
   "published": "2026-12-19T16:18:05Z",
   "image": "",
   "tags": [],
-  "score": 70,
+  "score": 66,
   "verified": true
  },
  {
@@ -864,7 +1522,7 @@
   "published": "2026-12-19T16:17:37Z",
   "image": "",
   "tags": [],
-  "score": 70,
+  "score": 66,
   "verified": true
  },
  {
@@ -892,7 +1550,7 @@
   "published": "2026-12-19T16:02:02Z",
   "image": "",
   "tags": [],
-  "score": 74,
+  "score": 66,
   "verified": true
  },
  {
@@ -906,7 +1564,7 @@
   "published": "2026-12-19T16:00:36Z",
   "image": "",
   "tags": [],
-  "score": 69,
+  "score": 66,
   "verified": true
  },
  {
@@ -920,7 +1578,7 @@
   "published": "2026-12-19T15:43:09Z",
   "image": "",
   "tags": [],
-  "score": 69,
+  "score": 66,
   "verified": true
  },
  {
@@ -948,7 +1606,7 @@
   "published": "2026-12-19T15:20:52Z",
   "image": "",
   "tags": [],
-  "score": 69,
+  "score": 66,
   "verified": true
  },
  {
@@ -1018,7 +1676,7 @@
   "published": "2026-12-19T14:52:30Z",
   "image": "",
   "tags": [],
-  "score": 69,
+  "score": 65,
   "verified": true
  },
  {
@@ -1046,7 +1704,7 @@
   "published": "2026-12-19T14:44:15Z",
   "image": "https://i1.ytimg.com/vi/DwFK9fT7QRE/hqdefault.jpg",
   "tags": [],
-  "score": 72,
+  "score": 65,
   "verified": true
  },
  {
@@ -1060,7 +1718,7 @@
   "published": "2026-12-19T14:30:00Z",
   "image": "",
   "tags": [],
-  "score": 69,
+  "score": 65,
   "verified": true
  },
  {
@@ -1074,7 +1732,7 @@
   "published": "2026-12-19T14:22:39Z",
   "image": "",
   "tags": [],
-  "score": 68,
+  "score": 65,
   "verified": true
  },
  {
@@ -1088,7 +1746,7 @@
   "published": "2026-12-19T14:19:49Z",
   "image": "",
   "tags": [],
-  "score": 68,
+  "score": 65,
   "verified": true
  },
  {
@@ -1102,7 +1760,7 @@
   "published": "2026-12-19T14:15:10Z",
   "image": "https://i1.ytimg.com/vi/DfTLhPctojM/hqdefault.jpg",
   "tags": [],
-  "score": 68,
+  "score": 65,
   "verified": true
  },
  {
@@ -1116,7 +1774,7 @@
   "published": "2026-12-19T14:02:43Z",
   "image": "",
   "tags": [],
-  "score": 68,
+  "score": 65,
   "verified": true
  },
  {
@@ -1130,7 +1788,7 @@
   "published": "2026-12-19T14:00:13Z",
   "image": "https://i4.ytimg.com/vi/kYxUA-uImec/hqdefault.jpg",
   "tags": [],
-  "score": 68,
+  "score": 65,
   "verified": true
  },
  {
@@ -1144,7 +1802,7 @@
   "published": "2026-12-19T14:00:00Z",
   "image": "",
   "tags": [],
-  "score": 61,
+  "score": 58,
   "verified": true
  },
  {
@@ -1158,7 +1816,7 @@
   "published": "2026-12-19T14:00:00Z",
   "image": "",
   "tags": [],
-  "score": 68,
+  "score": 65,
   "verified": true
  },
  {
@@ -1172,7 +1830,7 @@
   "published": "2026-12-19T14:00:00Z",
   "image": "",
   "tags": [],
-  "score": 68,
+  "score": 65,
   "verified": true
  },
  {
@@ -1200,7 +1858,7 @@
   "published": "2026-12-19T13:25:17Z",
   "image": "https://i.playground.ru/e/WX2rs0FROT7D3VB4sjGzHg.png",
   "tags": [],
-  "score": 62,
+  "score": 59,
   "verified": true
  },
  {
@@ -1214,7 +1872,7 @@
   "published": "2026-12-19T13:19:29Z",
   "image": "",
   "tags": [],
-  "score": 68,
+  "score": 64,
   "verified": true
  },
  {
@@ -1228,7 +1886,7 @@
   "published": "2026-12-19T13:00:09Z",
   "image": "",
   "tags": [],
-  "score": 68,
+  "score": 64,
   "verified": true
  },
  {
@@ -1256,7 +1914,7 @@
   "published": "2026-12-19T12:48:50Z",
   "image": "https://i4.ytimg.com/vi/g3dKmSFDMxY/hqdefault.jpg",
   "tags": [],
-  "score": 71,
+  "score": 64,
   "verified": true
  },
  {
@@ -1354,7 +2012,7 @@
   "published": "2026-12-19T11:27:28Z",
   "image": "",
   "tags": [],
-  "score": 59,
+  "score": 55,
   "verified": true
  },
  {
@@ -1424,7 +2082,7 @@
   "published": "2026-12-19T10:31:25Z",
   "image": "",
   "tags": [],
-  "score": 66,
+  "score": 63,
   "verified": true
  },
  {
@@ -1438,7 +2096,7 @@
   "published": "2026-12-19T10:29:02Z",
   "image": "",
   "tags": [],
-  "score": 66,
+  "score": 63,
   "verified": true
  },
  {
@@ -1452,7 +2110,7 @@
   "published": "2026-12-19T10:06:57Z",
   "image": "https://i1.ytimg.com/vi/xdcx-RJCy-w/hqdefault.jpg",
   "tags": [],
-  "score": 69,
+  "score": 62,
   "verified": true
  },
  {
@@ -1466,7 +2124,7 @@
   "published": "2026-12-19T09:47:00Z",
   "image": "",
   "tags": [],
-  "score": 66,
+  "score": 62,
   "verified": true
  },
  {
@@ -1480,7 +2138,7 @@
   "published": "2026-12-19T09:46:52Z",
   "image": "",
   "tags": [],
-  "score": 66,
+  "score": 62,
   "verified": true
  },
  {
@@ -1522,7 +2180,7 @@
   "published": "2026-12-19T09:31:00Z",
   "image": "",
   "tags": [],
-  "score": 65,
+  "score": 62,
   "verified": true
  },
  {
@@ -1536,7 +2194,7 @@
   "published": "2026-12-19T09:11:59Z",
   "image": "",
   "tags": [],
-  "score": 55,
+  "score": 52,
   "verified": true
  },
  {
@@ -1550,7 +2208,7 @@
   "published": "2026-12-19T09:07:30Z",
   "image": "",
   "tags": [],
-  "score": 65,
+  "score": 62,
   "verified": true
  },
  {
@@ -1592,7 +2250,7 @@
   "published": "2026-12-19T08:48:53Z",
   "image": "https://i.playground.ru/e/8_Yq8XHSSNVu0b--FAhsQQ.webp",
   "tags": [],
-  "score": 59,
+  "score": 56,
   "verified": true
  },
  {
@@ -1606,7 +2264,7 @@
   "published": "2026-12-19T08:36:37Z",
   "image": "",
   "tags": [],
-  "score": 65,
+  "score": 61,
   "verified": true
  },
  {
@@ -1634,7 +2292,7 @@
   "published": "2026-12-19T08:00:00Z",
   "image": "",
   "tags": [],
-  "score": 64,
+  "score": 61,
   "verified": true
  },
  {
@@ -1662,7 +2320,7 @@
   "published": "2026-12-19T07:19:28Z",
   "image": "",
   "tags": [],
-  "score": 64,
+  "score": 61,
   "verified": true
  },
  {
@@ -1676,7 +2334,7 @@
   "published": "2026-12-19T07:04:18Z",
   "image": "https://i.playground.ru/e/G8MP0yniMiB-0IP3X5zBig.png",
   "tags": [],
-  "score": 58,
+  "score": 55,
   "verified": true
  },
  {
@@ -1704,7 +2362,7 @@
   "published": "2026-12-19T06:28:00Z",
   "image": "",
   "tags": [],
-  "score": 63,
+  "score": 60,
   "verified": true
  },
  {
@@ -1760,7 +2418,7 @@
   "published": "2026-12-19T05:48:09Z",
   "image": "",
   "tags": [],
-  "score": 63,
+  "score": 60,
   "verified": true
  },
  {
@@ -1788,7 +2446,7 @@
   "published": "2026-12-19T05:28:40Z",
   "image": "https://i.playground.ru/e/7cpVJVPbCaFeSnVhIDGRYQ.png",
   "tags": [],
-  "score": 57,
+  "score": 54,
   "verified": true
  },
  {
@@ -1802,7 +2460,7 @@
   "published": "2026-12-19T05:00:00Z",
   "image": "",
   "tags": [],
-  "score": 63,
+  "score": 59,
   "verified": true
  },
  {
@@ -1816,7 +2474,7 @@
   "published": "2026-12-19T04:14:35Z",
   "image": "https://i.playground.ru/e/HYqTtdxv-PTTpdplmjsWHA.png",
   "tags": [],
-  "score": 57,
+  "score": 53,
   "verified": true
  },
  {
@@ -1830,7 +2488,7 @@
   "published": "2026-12-19T04:04:57Z",
   "image": "",
   "tags": [],
-  "score": 71,
+  "score": 69,
   "verified": true
  },
  {
@@ -1844,7 +2502,7 @@
   "published": "2026-12-19T04:00:01Z",
   "image": "",
   "tags": [],
-  "score": 62,
+  "score": 58,
   "verified": true
  },
  {
@@ -1858,7 +2516,7 @@
   "published": "2026-12-19T03:17:47Z",
   "image": "",
   "tags": [],
-  "score": 60,
+  "score": 51,
   "verified": true
  },
  {
@@ -2040,7 +2698,7 @@
   "published": "2026-12-19T00:00:00Z",
   "image": "",
   "tags": [],
-  "score": 59,
+  "score": 56,
   "verified": true
  },
  {
@@ -2096,7 +2754,7 @@
   "published": "2026-12-18T23:04:11Z",
   "image": "",
   "tags": [],
-  "score": 59,
+  "score": 55,
   "verified": true
  },
  {
@@ -2110,7 +2768,7 @@
   "published": "2026-12-18T23:00:46Z",
   "image": "https://kotaku.com/app/uploads/2026/08/large-1280x720.jpg",
   "tags": [],
-  "score": 59,
+  "score": 55,
   "verified": true
  },
  {
@@ -2124,7 +2782,7 @@
   "published": "2026-12-18T22:56:56Z",
   "image": "https://i2.ytimg.com/vi/eCvUpjNfIxU/hqdefault.jpg",
   "tags": [],
-  "score": 59,
+  "score": 55,
   "verified": true
  },
  {
@@ -2180,7 +2838,7 @@
   "published": "2026-12-18T22:19:01Z",
   "image": "",
   "tags": [],
-  "score": 58,
+  "score": 55,
   "verified": true
  },
  {
@@ -2320,7 +2978,7 @@
   "published": "2026-12-18T21:30:16Z",
   "image": "",
   "tags": [],
-  "score": 58,
+  "score": 54,
   "verified": true
  },
  {
@@ -2362,7 +3020,7 @@
   "published": "2026-12-18T21:17:19Z",
   "image": "https://cdn.mos.cms.futurecdn.net/4h7yFHUnFmZ9dYBmpQEMyP-1920-80.jpg",
   "tags": [],
-  "score": 58,
+  "score": 54,
   "verified": true
  },
  {
@@ -2376,7 +3034,7 @@
   "published": "2026-12-18T21:15:00Z",
   "image": "",
   "tags": [],
-  "score": 58,
+  "score": 54,
   "verified": true
  },
  {
@@ -2432,7 +3090,7 @@
   "published": "2026-12-18T20:38:49Z",
   "image": "https://i3.ytimg.com/vi/fNtaXtqb_WI/hqdefault.jpg",
   "tags": [],
-  "score": 57,
+  "score": 54,
   "verified": true
  },
  {
@@ -2488,7 +3146,7 @@
   "published": "2026-12-18T20:06:14Z",
   "image": "https://i3.ytimg.com/vi/vN274rhd_50/hqdefault.jpg",
   "tags": [],
-  "score": 60,
+  "score": 54,
   "verified": true
  },
  {
@@ -2544,7 +3202,7 @@
   "published": "2026-12-18T19:38:31Z",
   "image": "",
   "tags": [],
-  "score": 57,
+  "score": 53,
   "verified": true
  },
  {
@@ -2572,7 +3230,7 @@
   "published": "2026-12-18T19:11:27Z",
   "image": "",
   "tags": [],
-  "score": 60,
+  "score": 53,
   "verified": true
  },
  {
@@ -2600,7 +3258,7 @@
   "published": "2026-12-18T19:05:13Z",
   "image": "",
   "tags": [],
-  "score": 56,
+  "score": 53,
   "verified": true
  },
  {
@@ -2642,7 +3300,7 @@
   "published": "2026-12-18T18:30:03Z",
   "image": "https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg",
   "tags": [],
-  "score": 56,
+  "score": 53,
   "verified": false
  },
  {
@@ -2670,7 +3328,7 @@
   "published": "2026-12-18T18:27:03Z",
   "image": "",
   "tags": [],
-  "score": 56,
+  "score": 53,
   "verified": true
  },
  {
@@ -2712,7 +3370,7 @@
   "published": "2026-12-18T18:20:01Z",
   "image": "https://cdn.mos.cms.futurecdn.net/e9p8YDZToPQZfegZhxubjd-1920-80.jpg",
   "tags": [],
-  "score": 56,
+  "score": 52,
   "verified": true
  },
  {
@@ -2768,7 +3426,7 @@
   "published": "2026-12-18T18:00:28Z",
   "image": "",
   "tags": [],
-  "score": 56,
+  "score": 52,
   "verified": true
  },
  {
@@ -2796,7 +3454,7 @@
   "published": "2026-12-18T17:57:05Z",
   "image": "",
   "tags": [],
-  "score": 56,
+  "score": 52,
   "verified": true
  },
  {
@@ -2810,7 +3468,7 @@
   "published": "2026-12-18T17:54:52Z",
   "image": "https://cdn.mos.cms.futurecdn.net/YStK3kAiQWgxho33L4VjMA-1920-80.jpg",
   "tags": [],
-  "score": 56,
+  "score": 52,
   "verified": true
  },
  {
@@ -2824,7 +3482,7 @@
   "published": "2026-12-18T17:40:00Z",
   "image": "",
   "tags": [],
-  "score": 55,
+  "score": 52,
   "verified": true
  },
  {
@@ -2880,7 +3538,7 @@
   "published": "2026-12-18T17:11:37Z",
   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=300",
   "tags": [],
-  "score": 55,
+  "score": 52,
   "verified": true
  },
  {
@@ -2992,7 +3650,7 @@
   "published": "2026-12-18T16:41:50Z",
   "image": "",
   "tags": [],
-  "score": 55,
+  "score": 51,
   "verified": true
  },
  {
@@ -3104,7 +3762,7 @@
   "published": "2026-12-18T16:14:05Z",
   "image": "https://cdn.mos.cms.futurecdn.net/f9VyShUzecPRB5vdLiRWPZ-1920-80.jpg",
   "tags": [],
-  "score": 55,
+  "score": 51,
   "verified": true
  },
  {
@@ -3188,7 +3846,7 @@
   "published": "2026-12-18T15:56:34Z",
   "image": "",
   "tags": [],
-  "score": 54,
+  "score": 51,
   "verified": true
  },
  {
@@ -3202,7 +3860,7 @@
   "published": "2026-12-18T15:54:27Z",
   "image": "",
   "tags": [],
-  "score": 54,
+  "score": 51,
   "verified": true
  },
  {
@@ -3216,7 +3874,7 @@
   "published": "2026-12-18T15:42:13Z",
   "image": "",
   "tags": [],
-  "score": 61,
+  "score": 58,
   "verified": true
  },
  {
@@ -3230,7 +3888,7 @@
   "published": "2026-12-18T15:38:09Z",
   "image": "",
   "tags": [],
-  "score": 54,
+  "score": 51,
   "verified": true
  },
  {
@@ -3272,7 +3930,7 @@
   "published": "2026-12-18T15:12:30Z",
   "image": "",
   "tags": [],
-  "score": 54,
+  "score": 50,
   "verified": true
  },
  {
@@ -3328,7 +3986,7 @@
   "published": "2026-12-18T15:00:14Z",
   "image": "",
   "tags": [],
-  "score": 54,
+  "score": 50,
   "verified": true
  },
  {
@@ -3384,7 +4042,7 @@
   "published": "2026-12-18T14:55:53Z",
   "image": "",
   "tags": [],
-  "score": 54,
+  "score": 50,
   "verified": true,
   "_noimg": true
  },
@@ -3399,7 +4057,7 @@
   "published": "2026-12-18T14:54:50Z",
   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=300",
   "tags": [],
-  "score": 54,
+  "score": 50,
   "verified": true
  },
  {
@@ -3413,7 +4071,7 @@
   "published": "2026-12-18T14:54:26Z",
   "image": "",
   "tags": [],
-  "score": 54,
+  "score": 50,
   "verified": true
  },
  {
@@ -3441,7 +4099,7 @@
   "published": "2026-12-18T14:50:32Z",
   "image": "",
   "tags": [],
-  "score": 54,
+  "score": 50,
   "verified": true
  },
  {
@@ -3497,7 +4155,7 @@
   "published": "2026-12-18T14:41:00Z",
   "image": "",
   "tags": [],
-  "score": 54,
+  "score": 50,
   "verified": true
  },
  {
@@ -3525,7 +4183,7 @@
   "published": "2026-12-18T14:29:45Z",
   "image": "",
   "tags": [],
-  "score": 54,
+  "score": 50,
   "verified": true,
   "_noimg": true
  },
@@ -3541,664 +4199,6 @@
   "image": "",
   "tags": [],
   "score": 78,
-  "verified": true
- },
- {
-  "id": "7e13413561cb35758dd6a3e38942edd2f184bc2c",
-  "title": "GTA VI Review: The Open World Steals The Show",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wNHEtaEJjUTk5OXRKSHFFMFMxeGg0WU8xZ0JiUUdjWUs5STJkVUpjWHB6aHlRRV9lMV91c0x3cVVIMUx1UFFzZnM5dWg2WnRteE1pMQ?oc=5",
-  "source": "Geek Vibes Nation",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T14:24:52Z",
-  "image": "",
-  "tags": [],
-  "score": 77,
-  "verified": true
- },
- {
-  "id": "9938a2235174a0d5ee6dfa5cbcb48f76646db73f",
-  "title": "Should You Help Mattia or Not in GTA 6? All Choices and Consequences",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SempNS3VwQVdENmRmZ0RhODFQTjkxMlJXY0xaMVNwYnB6RUZwRHVUVTl2RVNodUlNeEV3M2V6NXhuTTFiSnZJWGVYVFFrSzFua1RhM1ViWWVfeXlLVmtZTzY2NHhRdjFI?oc=5",
-  "source": "VICE",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T14:17:50Z",
-  "image": "",
-  "tags": [],
-  "score": 58,
-  "verified": true
- },
- {
-  "id": "215ca8a667ba898fbbe42dbe0b8cf3c4057490fd",
-  "title": "GTA 6 разгромила конкурентов в голосовании PlayStation Blog",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXJZSDZZM292enBEX0NZU3pwV293V2c5MmJlbGZZUHZjTVdiWG00UmVkdDZkdC1wR0VwQ0MzcExkN1NKNjJWd1YzTTVNeGNHQmp2NkIxQm9GTlJtNWdWTWJ0UzV5bmxESlU1OUdjRTYyZ21yVXRmeU1ta1RzYzdUdHItcEN4REFHYXFUNG1RdmY4dWJ5R1FNQmprbVg?oc=5",
-  "source": "CyberMeta",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T14:15:08Z",
-  "image": "",
-  "tags": [],
-  "score": 70,
-  "verified": true
- },
- {
-  "id": "d0f6ea157d5a132d3c4f11c7f4acd17dcc96c9f4",
-  "title": "GTA 6: Brainwashing quest guide for permanent Focus boost",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pc2U5OVRzdXhCWWUyemZWNkd3UVFsa3h4N0RUX2llMVAzemhjY3AzbnpsQWxOcWpKeTlnaGZXLXVFMUFHNFo2eTFQTlpyUnJQVnA4TWkzV3lMYWVIcGRpQ1FJRldZd2dFZEE?oc=5",
-  "source": "The Big Lead",
-  "source_type": "media",
-  "category": "guide",
-  "published": "2026-12-18T14:08:20Z",
-  "image": "",
-  "tags": [],
-  "score": 72,
-  "verified": true
- },
- {
-  "id": "007c094b0fe86158a6bc7a19e92d6fda611c9041",
-  "title": "GTA VI sweeps nine awards at the 2026 PlayStation Blog Game of the Year Awards",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU0JpOVdDYzM1Z043QW5vS1dvZFd0N1VWNEJOOVpFWHRpUzVzS2RtTzlNVTgwaTJaRVlja0VNc3BKYUNzNVhwbnI5TFJRVmU5ekNaTWpBam5HVEFsa2Z1cENZNGlYZ1g3dUtPbnJlXzgtM3gtZGZ0UFc0NEtsMWF2TEJ4RFNXcWNQVlcyV2RLenk5M0FQWUJ5WkxoQlNYOXBENDlsUUNUM1lBN1RzazNlVnlfTUZuZDY2NXNVcElVa04zM3M0NkNJ?oc=5",
-  "source": "Instant Gaming News",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T14:08:14Z",
-  "image": "",
-  "tags": [],
-  "score": 67,
-  "verified": true
- },
- {
-  "id": "ca73a85c9f08fcadc991647f850aa2939e5b5319",
-  "title": "GTA 6 Beaten in Less Than a Day - Root-Nation.com",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0Q0RDBaS2gzalhoczNQbEZudHJsYVQ1SnYwRVV2Y1FvbHlFZTREbXc1OUVDT0VaYXpQUmhpdVlDbWd0UWM1U0RzS1U1U1hxQkE0c0FyN3VLcGNla1pTWUxHQnliUkpKM1ZBd2VIakRMVllsWGtRdFpUSWVVSlloZjZBaw?oc=5",
-  "source": "Google News (EN)",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T14:04:52Z",
-  "image": "",
-  "tags": [],
-  "score": 77,
-  "verified": true
- },
- {
-  "id": "a3228b314124d14ef4832c422d0aad881c25eb16",
-  "title": "GTA 6: All Presidential Bunker codes and locations",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yd285SHd1VHZwN2pjZFRUNktKNG52aE5SeU9JWk9zZ01sanRzalM3X05sTDRQdzd5SjNkMlhRNWxRM000azR0dUtGMTJTX3ZpeFN5QjdSQzBjeUFTTlpjR3dMWWM0ZVRhd0FXYUhWUDRNSFdreWJRaA?oc=5",
-  "source": "The Big Lead",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T14:02:20Z",
-  "image": "",
-  "tags": [],
-  "score": 72,
-  "verified": true
- },
- {
-  "id": "c4fffcd9f62297adc5f2cde56742198bcb096b4c",
-  "title": "GTA 6 неожиданно заставила 45-летнего игрока вернуться в спортзал после многолетнего перерыва",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLTd2VlVoV0ZKQzJqUnlSREpJQVNKMkI5UFZJZTRzVjlSVXlGaHBZSlkyOFBUQ0pJYVQxNE1zRWpjVEZEZzVYOXQ3WVZZQnRhZXZYUW1iXzFLX2VhV2pMUFhkRmg4aWJlSFpvSFNJWEZLeVBYVm5EaXdzZUMyU0VQR1A0dS1Ca1NJSWFLWVJQRF9SQlMxS0x1S0hzd0I0Q3E4eDZrZGRZZ090ZXN2WERzYUhfbXpWRVJHTkdqbFBn?oc=5",
-  "source": "VGTimes",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T14:00:48Z",
-  "image": "",
-  "tags": [],
-  "score": 72,
-  "verified": true
- },
- {
-  "id": "859facbe9af29f8e64ebd923641b91f2fef38902",
-  "title": "China’s Sudden GTA 6 Ban On Livestreaming Platforms Linked To In-Game Taiwanese Flag",
-  "summary": "Streams have been wiped from Chinese streaming websites, roughly a week after social media kicked off about the flag's appearance",
-  "url": "https://kotaku.com/gta6-grand-theft-auto-vi-china-taiwan-flag-streaming-video-ban-2001010698",
-  "source": "Kotaku",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T14:00:09Z",
-  "image": "https://kotaku.com/app/uploads/2026/12/GTA-6-Taiwan-flag-from-Threads-post-1280x720.jpg",
-  "tags": [],
-  "score": 60,
-  "verified": true
- },
- {
-  "id": "55ee401d76d84d887b974a00d72fdd8d7d812ad2",
-  "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWFhnMHV1NmRCWWxQeW9SSTJRRWVpeDZFd2FoclVBVGFkWTN1MEJuOUlBbGNXMjdjU2pGQmxPY0diQkRJQkk5TzBYNGM4UTlSMkNZZkhKdE9kREF0N1RLLWtONVI1SVdyTmUyc3NPVGhmTUxRRFJDUkxFSWVIY1NTWUZMNW04S0JGeEw5RE1jSnZscmVEeTQ4YVM3QzRRWjk3eXIyQmFhSWlvQQ?oc=5",
-  "source": "GameDev.net",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T14:00:00Z",
-  "image": "",
-  "tags": [],
-  "score": 70,
-  "verified": true
- },
- {
-  "id": "8430580ef7b264cd168d6570a7049553fca4fdda",
-  "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
-  "summary": "The CEO of IO Interactive shared his thoughts on GTA 6's sweep at The Game Awards and how high the bar for gaming has gotten after the reveal of 007: First Light's sequel.",
-  "url": "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
-  "source": "IGN",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T14:00:00Z",
-  "image": "https://assets-prd.ignimgs.com/2026/10/28/jason-and-lucia-01-1793212840753.jpg",
-  "tags": [],
-  "score": 60,
-  "verified": true
- },
- {
-  "id": "93e125d4e39d3d08f66663ee40ec524236db710e",
-  "title": "Триумф GTA 6: лучшие игры 2026 года по версии игроков PlayStation",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZWMyTGFiWDJ0ZW4wd3RvbmV4RzVvTGEtYlozM3RnYkM4ZVQtOEI3eUZoN2kxcFFWZDFueTBKVEM1N2w4cl9HbktRMnAydkJIaE1yZ1RsZkkyRjcteE1uVm1IRXk3ZEV5Ti1rdW5XZDRTTlJidi1BTU5ua3VIMngzRzZid1o5NHFFLVVFVzRlbzRiWWlaa1QzM2ZISVo?oc=5",
-  "source": "VK Play",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:55:14Z",
-  "image": "",
-  "tags": [],
-  "score": 53,
-  "verified": true
- },
- {
-  "id": "864f0aa530f7e3052a7f693674ece00f06add4fb",
-  "title": "GTA 6 победила в 9 из 19 номинаций премии PlayStation и стала игрой года на PS5",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSXhkOXBlYjAzS2lkNGM5NG9tdV9uWk9BOXNLZmNPR0xXSlB3TVRWVUpvZHBZVVRBTnBuN3gwa1RtV3BPNHh2bkpJWmlldUFuOW5qemJIU2dXdWUzS1BWUHFWNXlOWmJLVmt2VFdmZEdMblE0ZUJDTjF0MDJyY1NBVzFLcWpoc2pNOUhhNkwzblVhbUhzT2ZTLVE2U0ZPMmgyYWd3aG0tbnM0aFc5QTl6bVBDRFVCR00?oc=5",
-  "source": "WTFTime.ru",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:54:59Z",
-  "image": "",
-  "tags": [],
-  "score": 66,
-  "verified": true
- },
- {
-  "id": "69780bf6655389b8ebd2cb68b9bf2ee3460a4874",
-  "title": "GTA 6: Brainwashing quest guide for permanent Focus boost",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOThvMFdFUWllYnNkMVZaU0Z3bDJDOUxPbzZycGJsZ000MHpCOHBPYjYyVzNxcWpDS2FHMktBS1ozbGFkYnhidGVPRGtYTjA1MEZaaFRzcUV3SVAxVEh1bTR3cVhiaGp5eGdXUi1HQmotc2ZWZGVrSmRWVUlQSU9ya3E1WFJCZ2M5UkV0ekx6WlhSbTB6N2xrTXJzWG1SNU5VaHlYdzNrQXcxTThYd0FLQ3VpWWdDV29nbUpF?oc=5",
-  "source": "NewsBreak: Local News & Alerts",
-  "source_type": "media",
-  "category": "guide",
-  "published": "2026-12-18T13:54:05Z",
-  "image": "",
-  "tags": [],
-  "score": 70,
-  "verified": true
- },
- {
-  "id": "e4b50ef96a86dfb76e56081fbdb0da41d93fd7ad",
-  "title": "All GTA 6 Strangers and Freaks Missions – Full List and Locations",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbWJTYmJqdzlickxnVUtfVllDb2R2MU5lWUg0X3BoRnlfVTRMNE5aM0J3Mzd0YkpGejBub0VEOXBLTUVGRnVNX2dEbWlxSmlhVS02UW1xZlc5Y1BTZW5SNUw5RkNzZ1JLWUk0RzB2LWNPaXFZZVZTTFpUR2MwQkNXODIwanM?oc=5",
-  "source": "VICE",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:49:19Z",
-  "image": "",
-  "tags": [],
-  "score": 66,
-  "verified": true
- },
- {
-  "id": "a3c4030da11d4866e8c48751d3fdb4af14870f5a",
-  "title": "GTA 6: Nate And Lucia's Relationship Explained",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSZVo3d3RjTnF4OFo3UjZob1dpeXFKcGk4X0lITVBwdkE0WkNLVVhsRUFPdjZ2bFl0YXdxM2JpQnY4OV9UN2xUSlBqWEtaQ2JVb2gxRjB3RXFSRUlwTUVCMlBQdl8xWkQtSVEwTEZPVFU?oc=5",
-  "source": "ScreenRant",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:48:50Z",
-  "image": "",
-  "tags": [],
-  "score": 72,
-  "verified": true
- },
- {
-  "id": "156be79167641fe0e0266b94e32074648e1973e5",
-  "title": "В GTA 6 нашли способ заводить запертые машины без Key Cloner с помощью сбоя на заправке",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnhhbkNUVGNpdkZPMTJ2TWt1U3UtTkVCUWw0WXF0S0dnSWl6alppYnNXQ2oxV1pzZjN3d2dIdVJWcm5idkpqTk1QWEJCUUh1dGMtUjJmVzJzckMtTktOWmpUOUdDSE52R2RjZ09iTlEwQXp5YTgtQnA0Qks2anBySllxZ3M1dmZtRUpOZTFObi1zcGVrM1MzVXlkcGRqT3hHWG1mZHAzSFNkU1NkZVhCWTNTRVJqdENRd1l0YmZ1VXZGZlkzWkluRHRaQ19aVDA?oc=5",
-  "source": "VGTimes",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:46:13Z",
-  "image": "",
-  "tags": [],
-  "score": 74,
-  "verified": true
- },
- {
-  "id": "0671a7b4bfe6d49044eeb03a08f26767f8f11d53",
-  "title": "В GTA 6 нашли новый баг с бесконечными деньгами - для него нужна всего одна лестница",
-  "summary": "В GTA 6 обнаружили новый баг, позволяющий бесконечно дублировать деньги и ценные предметы. Для этого игрокам понадобится сумка с добычей и обычная лестница.",
-  "url": "https://www.playground.ru/gta_6/news/v_gta_6_nashli_novyj_bag_s_beskonechnymi_dengami_dlya_nego_nuzhna_vsego_odna_lestnitsa-1900966#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "source": "PlayGround.ru",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:44:17Z",
-  "image": "https://i.playground.ru/e/GDNP5rFxO8ACymxnYOV1eQ.png",
-  "tags": [],
-  "score": 65,
-  "verified": true
- },
- {
-  "id": "c781df9832a226baedbdd6fcfd2f0d56edc321d4",
-  "title": "How to Save Nicole in GTA 6 – Perfect Heist Guide",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSWNpa2k4RUh3a1N5WlBsMmVxUFZjYUpQbThVRFRDZVNCQnNXNkZVNEQ3d2c2UXJ2Q0lfSWE1NWozWHRpajNVZHh6Z1pZUndPQWhLQUMyYi1FOFBvczVvUWkzejJKa1VYTlRXTlp2ZjJONF9rYmhJa0tSSk56QmlLeDhVVQ?oc=5",
-  "source": "VULKK",
-  "source_type": "media",
-  "category": "guide",
-  "published": "2026-12-18T13:44:17Z",
-  "image": "",
-  "tags": [],
-  "score": 70,
-  "verified": true
- },
- {
-  "id": "d93cd59d53c5676937d44fcd00649181794e4462",
-  "title": "GTA 6 стала игрой года и завоевала 10 наград",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfQS1aTHAtSzlaVE9SR1pjUkZUREg5Rmlmc0xnVEVVZ29mM052Mm5QVXVraXZhTUxEY1FCdlphekZPQ0lhRWVOaWE5aXRNbGtxclZGYmJBWE5LZE9RbmZTSkNIWWxSTW1vdzJj?oc=5",
-  "source": "Techora.ru",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:39:53Z",
-  "image": "",
-  "tags": [],
-  "score": 53,
-  "verified": true
- },
- {
-  "id": "21930f196095063513bcc3b6c1b75b324b76beb5",
-  "title": "GTA 6’s Story Is “Much Better” Than GTA 5’s, Says Michael’s Actor Ned Luke",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZWHZrYkxrNGVpR3FkdW85UXNfVnAzeWFrWEw3YU0zaWJpZ1FJVkk4bWRKYmFfLWJ3YWlON1NLWTV3ejFQYy1LY3hFUE10bkx5N2VvaFJ5clFoWFI4NllFSXdJVzhQdGg4?oc=5",
-  "source": "MP1st",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:38:27Z",
-  "image": "",
-  "tags": [],
-  "score": 53,
-  "verified": true
- },
- {
-  "id": "21472f27225cefd6e90c9b37d7770d8589bc6fb2",
-  "title": "I Read Epic CCO’s Twitter Post About AI Making GTA 6 So You Don’t Have To",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTGgwTk9XYzFCRy1GWWxuTlQtc0NfMWpvYndvLWNHVm5nVHV2REFOUEpma0pVSjdjSlVURS1obkhtZDcxejRLX21kbkRTZEZmeFI4WExoOHdYTjJoalA3NTdFSHQ1cDZnOGpseTRzaVdjV1Axa2M2TEdyYklYVjk3aVJGOVpmUQ?oc=5",
-  "source": "TheGamer",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:35:11Z",
-  "image": "",
-  "tags": [],
-  "score": 72,
-  "verified": true
- },
- {
-  "id": "666413b942ac3a5f7bc83bc18b512024a6cd51cb",
-  "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0tYcEtOTVBJTUVJb0p6enlQcFg3My1vWjVSVnZUU1l6MFFZWTkzRVBhLWsxSFdBWE9sc1lFeTlpeUcyZ3V2WXByWlVFZ1l2aG1VdWdlb1V3RG1sNXZBU1c4QV82RjJEbkx0VXJTcm9vTmZsNzNfZkhObUx5RmxYYTI5M2w5TloxTldMNV8tSnpJUnpSQU5vOFhuMThEV2ZiSkRHSmtDUFlIdnZsWVNWRmFTSHQyOUZFMEFKckROMkhjQ1REZVE?oc=5",
-  "source": "GamesIndustry.biz",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:34:20Z",
-  "image": "",
-  "tags": [],
-  "score": 53,
-  "verified": true
- },
- {
-  "id": "53e228a976d70b163ddef450f9bdc13b6075f1ea",
-  "title": "GTA 6 прошли за 21 час: геймер-рекордсмен раскритиковал затянутость сюжета и ожидание звонков",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcUdaUUtyM25zUFFncGxMU0lBbmFRT0xfMG5fN0RiUzhGQklnT3BUT05EZ1N6OGlGbVZKMm9xSTF4NWxiTkcyWDg3X0lXY1dIYnFsMUZ0d2RaRDBmOXZQdFY5Q0JlYnVoNnE0S3B2cDRGVEhhalN6NHIwRkYwS0hsRTRKZnJ3dmtzN2lUOUxCaVVSRElGVDl6dW1mTEZZTUVZR0w4blY3WGZuVGhjV2lDWU9DVmRoZjFJOTlCTU1QYlk5cHFxQ0dtZ1N4azJySGNkRE9WdDhFckJnYWVYVWpGekpVdzFULVc2T1VQWdIB6wFBVV95cUxOUTZObkJlUTNENTYtRlZBUkR1Q1hTaUQ4U21vNERJWVdGaWtxSGo0a2VQbDJnTS1EU2lnLVBET0djQ1JUMmsxWW82bE4wWlN6bVdWelVmQWhfZ0pKYnlYY0lLTjBfMnJuUUFOUThoZXVGbGNWVjFBeF8tUWhEOFVPUUhnMFlucWp5a2ZXbEtISmdRYlU5V2llblNUcVhLaFlEMlkwbnppdEU1ZnhTT1V2ZmZTT1pCM3Jpdk1lOS1HcUsya09xcTU0WE1OMXJTYmYtaFhUcXpiTktaMXVSSWQyQ0ZOWmhRV2xvYmlN?oc=5",
-  "source": "Overclockers.ru",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:29:00Z",
-  "image": "",
-  "tags": [],
-  "score": 56,
-  "verified": true
- },
- {
-  "id": "bc93b9d6002087df1dddddae7586a11ecf8de4a0",
-  "title": "GTA 6, Ocarina of Time Remake Led to 31 Percent US Spending Jump in November",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmlXZ2FjTVowbVQtbTR4NjlSeEdObGNJVFdwckFJdDZsSU84Z0ZlZVlaRTlnWjcySXNmNkx3aUtMOE9hZjBHQk5ONmMzcmxlWDV4dlBzYlNXcVNLQmRxMjliY0lyX3lEai1vRVlacm1qX0diRU5JSHhZNkI4c2JjVkNDNTVsa2tTTzA1ZGVpUldjNUhhLXBhQlhod3l6TnNBZk05em9ZMUJkRm5RWk9RcGZHZk10RUE?oc=5",
-  "source": "GamingBolt",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:28:34Z",
-  "image": "",
-  "tags": [],
-  "score": 74,
-  "verified": true
- },
- {
-  "id": "6ad397b39bc6e033849dc6ef82a9199c1e0595b1",
-  "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
-  "summary": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\"",
-  "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-  "source": "PC Gamer",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:27:54Z",
-  "image": "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-1920-80.jpg",
-  "tags": [],
-  "score": 53,
-  "verified": true
- },
- {
-  "id": "a5331de0388ffa7d6749dd908d6d3dc44cac204a",
-  "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
-  "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game. While the race to get the leaked Xbox Series X|S version of GTA 6 working smoothly on PC is still ongoing, modders hav",
-  "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
-  "source": "GameSpot",
-  "source_type": "leak",
-  "category": "leak",
-  "published": "2026-12-18T13:27:06Z",
-  "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-pool.jpg?w=300",
-  "tags": [],
-  "score": 53,
-  "verified": false
- },
- {
-  "id": "f5bcc9b460c5fa9d6056fadbefce64901a07a667",
-  "title": "Затравленная хейтерами сценаристка GTA 6 и вице-президент по анимации Rockstar Games рассказали, как строились отношения Джейсона и Люсии в GTA 6",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORmV5dmVheHYxdllQWWhEQXZkQ2RITXpVUDFPaTRRajFldjRkUWM3UnZVcFRUVjhmWGNhLTNPRmd0SXZTVXBvaGI4SkN6eGxqT05SSGtJekZPWEd1UlgyNGR3WWVudkZjbndoSmFIbTdwR2VEd2FmelVUcHpPc2tYOTlUYi1XOEZtZTdielRCbzI2ZnZoVGFPTlQ3cHJOYUcyQkZBdzFReVRaQzBBZ3EwNlUxNGZZWURCbmwtbkk1RVZITUlESWxWX05qQU9JUk9PaWFfalV0dWYtUEN5ZGJUNkI5MFh4XzJMS1ZXSGFYNmx1MnFxM0ptU0pLQVZxZ2xsQzJBOEpR?oc=5",
-  "source": "GoHa.Ru",
-  "source_type": "media",
-  "category": "guide",
-  "published": "2026-12-18T13:21:19Z",
-  "image": "",
-  "tags": [],
-  "score": 53,
-  "verified": true
- },
- {
-  "id": "513c3829b2c90b6e569a32cdc6de9933da83422e",
-  "title": "Fosters PC",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52bzZ6dzY5VlU5OXNRMGROZmc3S1FpYUNHY1BNeUo1MGxTLTFGVFNZaExKWnpxLTV2UEl6VUFPX2Q3TWw3Z3BNSnJjZw?oc=5",
-  "source": "MAX",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:21:03Z",
-  "image": "",
-  "tags": [],
-  "score": 62,
-  "verified": true
- },
- {
-  "id": "f53b61ee99bc2ae411f3258a02844948a46855d8",
-  "title": "Sideshow и Rockstar выпустят официальные фигурки GTA 6",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWF90amVQVmxDYnQyTkxKSWp0T1lfS1ZhTVNScktvQWVZYjRaT2lNQ1pUeDlhcU9Hc3hzTW5UMjZRcXB2c1lYZXVpeWxjSHNtLTdYQlBJVEpLdjhRRk8zang3TlBCcEFtdVRuRHhPNG9XNkg0TklIZlpzNl9FNzRfc2dtQ0hJLVZHTmgtVy1tN0wzbHJrdjZCdFZwbmprMXo5c21IRFd30gGrAUFVX3lxTFA4a1hTYTA0dlNobFZKMWVkci05MHlOXzVQRnZvSUg4ZHFXLTctVXBhM3VWVmN0Tld5TDM3amY1clFpSmlRV2QydkxubVVuclZMV3lUa1h2TFhMd0xJamVRQWFiamo1RVRjZVRBblBGMzkxVzN5MWx0Y3N0aXRsRC1Hd2NrUzM1SWZzNW1zZ2tQZHFLcTJMbEtlckNvckVadGI5Y0cyYWtfMDh4WQ?oc=5",
-  "source": "Tribuna.com",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:19:00Z",
-  "image": "",
-  "tags": [],
-  "score": 77,
-  "verified": true
- },
- {
-  "id": "a72e58229d294f423fdc6d0780ba1001a0cea836",
-  "title": "Satan in GTA 6: How to trigger the demonic ritual and defeat the boss in Hell",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNTdVYVp2SWNwSkFzTmliV3kxNGF2d256bVVjRTh3akxZVFlhUm1ZVFJhdVRYRExSTy1Xd1dzdzRnTTRrMG9YbFVEMFpBNEZXLUo0UHEycGtTR05sZ1RSZ2Z3SWlyUmRmM2NmS293NWkxQ2xQZnZPT3VnUzB4YlBfUUtURE5xVWZYOHljZE9NZU8xaHhUZ1NGOFpYRzVjTlliMS15Z05pZ3ROcUhteWM2Sk4xYUUzeC1tWlJjajhTSFEyVHZfN1Bna0RZWTdZQzlvd1NJWE1kY1MxRVZkN0RsQWRn?oc=5",
-  "source": "Sortir à Paris",
-  "source_type": "media",
-  "category": "guide",
-  "published": "2026-12-18T13:18:14Z",
-  "image": "",
-  "tags": [],
-  "score": 77,
-  "verified": true
- },
- {
-  "id": "747b8b9b80da579a1c9e288a755d67f2fce34c61",
-  "title": "Сатан в GTA 6: как запустить демонический ритуал и победить босса в Аду",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLUxFRU9ZSDRiNDV5VGJuYnpUU0RJTEhWdTY0QzNyVktCaFBwWW5fQS1IdkxHOTFiQlRaTUU1aUViemMxRFRKU3J5YjVSOFB6NzNZUDdFOUpzN3ZvN2lBYlJ4X3VtTXJabTMxR3J3VWtOX01zNTNfb0g4SVRkd0Z2MFJNZWVlTzhrRnZ3V2hrQ0VnX1RGZ1ZEdUN3ekVaeHF6UmR4WHFQdkdsZ1dJM1pzMmd5aXZ3bnZ4QkVSRE1FcWxYd2Y3RGVWdV9SWUI4R3JxMHd4U1pITEVhcEU?oc=5",
-  "source": "Sortir à Paris",
-  "source_type": "media",
-  "category": "guide",
-  "published": "2026-12-18T13:18:14Z",
-  "image": "",
-  "tags": [],
-  "score": 70,
-  "verified": true
- },
- {
-  "id": "0866c397e3d8303b22c4f85ebb4d9ac00ba82e44",
-  "title": "What We Played – GTA VI, Marathon & Stage Tour",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUUJPb1dUQlJKZk5acHpNa1ZsbkxUTEUyanM2em1KeV9LMTZteUpWcUtndEpubS1VX2pXalVkYXY3aGJaa1NTdDVoUVdNZld5MzJvSkIzZmNyT3hvMmE5UGNiTFFWTXVFb2R5SGszRU5qd0UxdGdiWUdGelNIejdXbF90LS1qYzZZWkE?oc=5",
-  "source": "TheSixthAxis",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:14:58Z",
-  "image": "",
-  "tags": [],
-  "score": 56,
-  "verified": true
- },
- {
-  "id": "86b4612416f0a1be901b32110e2f3d7e71faa0c9",
-  "title": "New GTA 6 Money Glitch Is the Easiest One Yet",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YUlRrU005Z2xnMDBPT2E4d3BIajd4ZlVoVmZFZVduZUpNMFdSVlRQbUtpZ3NIMnZUdVlhamp6dkV6Z3VXYUdaLUkwUy1XVzdGMEd2dmZ0blJMMjZZSTBZLUdrV2VLOUttSVZIU0R3NA?oc=5",
-  "source": "VICE",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:11:07Z",
-  "image": "",
-  "tags": [],
-  "score": 53,
-  "verified": true
- },
- {
-  "id": "44cd7fe93cc72bd65665d2d791716aedf749cd47",
-  "title": "GTA 6 Panini Cards: Release date and how to get them",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuWmRjanJjOFZ5TXNSN1NLQjlsUGEzeVhqdUMxSU1VQmdPU0UwQTdyczhXbHJhNFJ4dXVPSkJtZUFqZXoxaW52aXhoNlF3VnhHQjZmN3NVclFkQmhRLTZ2OVUwVTRQUUp1eV96WHdmeDY3Zw?oc=5",
-  "source": "Radio Times",
-  "source_type": "media",
-  "category": "guide",
-  "published": "2026-12-18T13:02:40Z",
-  "image": "",
-  "tags": [],
-  "score": 77,
-  "verified": true
- },
- {
-  "id": "c10f7327e41ac3c9f646e34d9bc3eaa5259280ee",
-  "title": "GTA 6 неожиданно стала фитнес-мотиватором для 45-летнего геймера",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWRROFhEZHlGVVhkX2ctR2d0OG9Eb3VyZWVZVUg1d0dzMi1lYmdfN3A3RHdUU1R1LWt2VWVkOUs1QzlybE1EZXgtWHJOUGpoRDllYlI1Zi1TYzh6UGZJQlp1RWRGLTRpTVc3a0tLU25CUjZKZURmdHlld3NvQ1o1cC05Yy1xNi1WQ05DcExYMlBqdm8zVlFMclNBWGJpV2hwa1F3?oc=5",
-  "source": "Shazoo",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T13:00:00Z",
-  "image": "",
-  "tags": [],
-  "score": 53,
-  "verified": true
- },
- {
-  "id": "7ea9938f5b7465851ccf9723931a920cb19bdaf0",
-  "title": "Игра наподобие GTA 6 с помощью ИИ: руководитель Epic Games утверждает, что разработчики смогут выпустить масштабную игру с открытым миром за несколько месяцев благодаря ИИ - Notebookcheck-ru.com",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQTzAxN2VpQ2NZcWZzeWl2RV9KeE9Xb2hOYlVkdFZBbzc3bktaWXpMbUVtMng0Wjc4bkpjZDEyN3FoUTZqMk15aDhZaDVOY0RFbHVoS3ZnQUtLWVhfTkNtNEFGTHFBTTdqaVRIR0FLbHJ3OXNrYTVIeC1HbXVTTVhuR0E3d0lYN0ZNeHE5V0dfdnJibVhwaEVQOUxXQWVSc1RrcDZfN3d6X1pIN1RpWXVabUhraS04a29wczFVdTYwNDBRbm5kVHJ3TEJfN2ZQNUdGcDhKd3VNUDdIb1hHTjBKTXZKeGJ6MTVqS20taFQ2bTBHdTk4SjNNZ01ySnRhSXNTSGJsa3hsNlBpT3JrNTYwNkszeU91eWQ1aldqWjgxUkRHVThhSmJhVUZMRF9GTGtmWkY1VUpxcG82S25BbnZBM1FUNWlrb0U?oc=5",
-  "source": "Google News (RU)",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T12:58:00Z",
-  "image": "",
-  "tags": [],
-  "score": 66,
-  "verified": true
- },
- {
-  "id": "dc238852a4655967b22b72e68c0f8733c155a51a",
-  "title": "Should you buy a PlayStation Portal for GTA 6?",
-  "summary": "The PS5 is incredibly difficult to get your hands on right now, but is the PlayStation Portal a worthy alternative?",
-  "url": "https://www.gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6/",
-  "source": "GamesRadar+",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T12:56:48Z",
-  "image": "https://cdn.mos.cms.futurecdn.net/u5auVNnTKkXcZ4nuh2MBBG-1920-80.jpg",
-  "tags": [],
-  "score": 53,
-  "verified": true
- },
- {
-  "id": "546132a620fbdd763ba8876dfb90da08480763c3",
-  "title": "Handy GTA 6 glitch will automatically give any car 10 storage spaces, even supercars",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHE4TFFpUFhVWGZ3el9vOG5wRjk2Uld3WHRGSE9MbnpyUWFJT0RVakpnT2R2aEkxN3d2Q2xZeGYtRmR1YmtMVGlZMkY5a1EzZk5hanFLV1NGUE4zUHR1eGczdzh1V25rODlpUTJsV2pYTFVPaDRMTUNtdk1iWkRDZlJUY05tLXVVM1RnaTluV2QxallxVlRNQzl2OGN4cUZNNFhLMVdrejB4N0hqN0VYRmtDUQ?oc=5",
-  "source": "The Tab",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T12:51:13Z",
-  "image": "",
-  "tags": [],
-  "score": 66,
-  "verified": true
- },
- {
-  "id": "6a2a8a962cf9df8f08421be92bc4e58020230c64",
-  "title": "Girl, chill: All the meditation spots in GTA VI, so you can get permanent boosts to focus",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSDExN0ZXZEpCRW9lbkNpNWFVMXF5dG1NRG40eWdBUlcwYzdYTURycmdidzk2Z0lIUE1OZVlqT3NpckhnbHdWdTNOQnpHVXZsS1JQUmRnYTExbC1qdHRONVpDY3ZXNDBZMGVteV93X01wNFhic2kwdGlaeXkyTXc0UmNoaEc1QjI0Ui1QYW82UzRZVjJRZk5tU280M2RZMEV3Y3FEU2ttRGw3aVBvZkttT0VLRWRGRTQ?oc=5",
-  "source": "The Tab",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T12:48:18Z",
-  "image": "",
-  "tags": [],
-  "score": 69,
-  "verified": true
- },
- {
-  "id": "c69406e3a2de2b853e9cb4cc2a44a4bf6e4fbe79",
-  "title": "Месяц с релиза GTA 6: что произошло и как игра Rockstar изменила индустрию",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yakJrbnR5eXFtR1JQV2dPdnJ6OEM0RFVfQllDYnBsRUxRV0NZaWZ6T0k1TmpkLXhHdFQ1aXlGQ3NzeW9FNUE5SXFNc3hyQmVwaTJrNTM2LVFhTDFyb29NckR6WU9jd3VxUzNzdHZMQkRHR0QyVE5hdmpIOA?oc=5",
-  "source": "CyberMeta",
-  "source_type": "media",
-  "category": "guide",
-  "published": "2026-12-18T12:46:52Z",
-  "image": "",
-  "tags": [],
-  "score": 52,
-  "verified": true
- },
- {
-  "id": "9724e3f7c955cbc92ff09c26640f339642000846",
-  "title": "GTA 6 запустили на ПК с 10-летней видеокартой: сколько FPS выдает игра",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlhTbi1pWEFxWngzdFB1Y1R6Sjh5Z29La2thVUlwMUVYR1lDdDJPMFQ3dE1UQW1FcHk3Z2E2RDdFVUdmM2JMQ3JYWldtdVVLSFBHdVRtczZNYmJQM3hOOV96NlVrLWFNeldKWkx2OTIwbXJfRHJaX2o3TXZNRGIyT2QySWl2R1RwOERWd18zb05oR052bWZ1R3JKTXAtN0czYWRNVGY2V3J6SlBwaHlyaFFmb2taZEt2VWFzRmZVR1JHQdIBxwFBVV95cUxQX2JiWEVHNEhISmdlNkRtd0JzVXBlTTEyNUktUVUyeS1ic04zQ3Q0UlQ2OWZmaHVYaGlkQjVCS01zMk4zb2R1T1ZuQ2lHWlJwS2YtX0lTQ25hRjQtYkhQNEJkSjREVkJHc19zYTBteXM4Y3IwNDJIZXY3MkowaXU5TkZfUFA5emhST2s0a3hmekFkYWJtQUpCTkpzY0s1S3MzaTAwQkNQSGJXRUV4QUQxOHJHZ19hM0JteWJZU0tfVDNPUk5iQzZZ?oc=5",
-  "source": "УНИАН",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T12:45:00Z",
-  "image": "",
-  "tags": [],
-  "score": 66,
-  "verified": true
- },
- {
-  "id": "55d5f33e4e16adaf71e5ead66e7a7b4b64584087",
-  "title": "Skunk Apeology 101 Walkthrough: How to Find Bigfoot - GTA 6 Guide",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HU09vOTBYTkRpWFBtS0xkZGtqa01qbXloa3FBcjlRVzN3THlCUzFTeFBXSUt5aFdlV2FuakdmUUVLNVdGTFVNV0FoVnZ1TTI4NllaVmZUNmFTWVE5RDI0aWQtLXJGWE1KdVkwZ0RrVQ?oc=5",
-  "source": "IGN",
-  "source_type": "media",
-  "category": "guide",
-  "published": "2026-12-18T12:24:14Z",
-  "image": "",
-  "tags": [],
-  "score": 71,
-  "verified": true
- },
- {
-  "id": "9d1fda6ee6fbd5f47552c5c92227c8bb3ddb7cbe",
-  "title": "Samsung добавляет GTA 6 на телевизоры Smart TV через Xbox Cloud Gaming - Notebookcheck-ru.com",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUngydXdKeWQ3NFdLLTVnQVUtcDhLZDJBNEdva0RQSUdGUXl3RXM2SXc5ZXdYcHRCNEVud3laeWZXWmc3YVhRNmZPOFFoSVVFYlh6ZkhmZEFOV1MwRU4yU3l2UHh6VlBhR3otU0RJVFJxZU43Zjg5VjQ1X1NucV9uOUtZR3FvM0NIR2dVcWhBQXlZUmd1RmdwbmJ5LXZ5a3dYQTNFb1dYc1B6dFBHRl9ObmtUUDd2R2Q1T3ByTQ?oc=5",
-  "source": "Google News (RU)",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T12:17:00Z",
-  "image": "",
-  "tags": [],
-  "score": 69,
-  "verified": true
- },
- {
-  "id": "cd77c227a6fce02a4c29407b8f399d871e71c18a",
-  "title": "GTA 6 Janjak Garage Safe Code and Location – How to Get the Pink Gin Tulip",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WNXltaDJGLWRsMGg5bzl3Q09uNUV1WWtrVWNUZVBRQjlDbUN0SHp6b2gwdDVSSlBFVXAwUDNSSnVxazFhR3BCTFF1ajNOdlY3OWpoUzFkdTJ0LXZtTV9hMFhrU3pnTE5DTWc5NzA1clAxYjd1aEVBblNURQ?oc=5",
-  "source": "VICE",
-  "source_type": "media",
-  "category": "guide",
-  "published": "2026-12-18T12:14:04Z",
-  "image": "",
-  "tags": [],
-  "score": 65,
-  "verified": true
- },
- {
-  "id": "6bf550b99f2dcb69d3a4aeb2930d3c5961339fab",
-  "title": "В GTA 6 нашли способ навсегда сохранить танк в гараже - игроки могут регистрировать даже запрещённый транспорт",
-  "summary": "Игроки GTA 6 обнаружили необычный эксплойт, позволяющий навсегда зарегистрировать в гараже практически любой транспорт, включая танки, лодки и другую технику, которую игра обычно не разрешает хранить. После этого выбранное средство передвижения можно вызывать в любое...",
-  "url": "https://www.playground.ru/gta_6/news/v_gta_6_nashli_sposob_navsegda_sohranit_tank_v_garazhe_igroki_mogut_registrirovat_dazhe_zapreschyonnyj_transport-1900937#utm_source=rss&utm_medium=referral&utm_campaign=news",
-  "source": "PlayGround.ru",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T12:10:28Z",
-  "image": "https://i.playground.ru/e/JMIzbBCL7P322nv-S-R01g.jpeg",
-  "tags": [],
-  "score": 64,
-  "verified": true
- },
- {
-  "id": "a57ccdf93c76a8f4208e7bff602aa9bf62ab2f55",
-  "title": "Can you sell watches in GTA 6?",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54VHUySGRVQW9halNpUGdSdG1uQXRRUUJCRjBUWi1fTlU0anNVNXJMNU9XN1BDU29iWC02bG1zcTBMdGY5aUcyNHU0LWNGYWEtLW5qN0UyTWUtZDNrNnVzRlE4UkJJbzdZMjJsNDRjanFJX0xmbkt1ZVFOc00?oc=5",
-  "source": "Radio Times",
-  "source_type": "media",
-  "category": "news",
-  "published": "2026-12-18T12:07:53Z",
-  "image": "",
-  "tags": [],
-  "score": 73,
   "verified": true
  }
 ]
